@@ -226,66 +226,27 @@
   });
 })();
 
-// Use the rendered bar edges. WebKit can return unresolved CSS functions for
-// right/bottom, which cannot be parsed as numbers for IntersectionObserver.
+// Keep quick contact stable as the mobile browser chrome expands or collapses.
+// Watch whole contact regions, never individual links or the bar's own geometry.
 (() => {
   const bar = document.querySelector('.contact-actions');
   if (!bar || !window.IntersectionObserver) return;
-  const forms = new Set();
-  const covered = new Set();
-  let links, frame;
+  const visibleRegions = new Set();
   function sync() {
-    bar.hidden = Boolean(forms.size || covered.size) && !bar.contains(document.activeElement);
+    const active = document.activeElement;
+    const editing = active && active.closest('form');
+    const hide = !bar.contains(active) && (visibleRegions.size > 0 || Boolean(editing));
+    if (bar.hidden !== hide) bar.hidden = hide;
   }
-  function track(set, entries) {
+  const observer = new IntersectionObserver(entries => {
     for (const entry of entries) {
-      if (entry.isIntersecting) set.add(entry.target);
-      else set.delete(entry.target);
+      if (entry.isIntersecting) visibleRegions.add(entry.target);
+      else visibleRegions.delete(entry.target);
     }
     sync();
-  }
-  let observer;
-  try {
-    observer = new IntersectionObserver(entries => track(forms, entries), {rootMargin: '0px 0px 88px 0px'});
-    document.querySelectorAll('form:not(#finder-form)').forEach(form => observer.observe(form));
-  } catch {
-    if (observer) observer.disconnect();
-    return;
-  }
+  });
+  document.querySelectorAll('#contact, footer').forEach(region => observer.observe(region));
   document.documentElement.classList.add('contact-ready');
   document.addEventListener('focusin', sync);
-  bar.addEventListener('focusout', () => queueMicrotask(sync));
-
-  function measure() {
-    frame = null;
-    // Temporarily expose a hidden bar only for this synchronous layout read.
-    const hidden = bar.hidden;
-    bar.hidden = false;
-    const rect = bar.getBoundingClientRect();
-    bar.hidden = hidden;
-    if (!rect.width || !rect.height || !Number.isFinite(rect.left) || !Number.isFinite(rect.top)) return;
-    const inset = n => -Math.max(0, Math.floor(n) - 12);
-    if (links) links.disconnect();
-    covered.clear();
-    try {
-      links = new IntersectionObserver((entries, current) => {
-        if (current === links) track(covered, entries);
-      }, {rootMargin: inset(rect.top) + 'px 0px 0px ' + inset(rect.left) + 'px'});
-      document.querySelectorAll('main .btn, main .hp-button, .hp-finder, .hp-track, main summary, footer a')
-        .forEach(el => links.observe(el));
-    } catch {
-      if (links) links.disconnect();
-      links = null;
-    }
-    sync();
-  }
-  function schedule() {
-    if (frame == null) frame = requestAnimationFrame(measure);
-  }
-  window.addEventListener('resize', schedule);
-  window.addEventListener('orientationchange', schedule);
-  window.addEventListener('pageshow', schedule);
-  if (window.visualViewport) visualViewport.addEventListener('resize', schedule);
-  if (document.fonts) document.fonts.ready.then(schedule);
-  schedule();
+  document.addEventListener('focusout', () => queueMicrotask(sync));
 })();
