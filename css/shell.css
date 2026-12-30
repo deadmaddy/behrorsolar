@@ -62,7 +62,7 @@
   .header .shell-language { font-size: .8rem; }
 }
 .header [aria-current="page"] { text-decoration: underline; text-underline-offset: .3em; }
-.footer { background: var(--shell-navy); color: #fff; padding-block: var(--shell-space) 6rem; content-visibility: auto; contain-intrinsic-size: auto 32rem; }
+.footer { background: var(--shell-navy); color: #fff; padding-block: var(--shell-space) 6rem; }
 .footer .footer-top { align-items: start; gap: clamp(2rem, 5vw, 5rem); }
 .footer .footer-brand, .footer .footer-contact-name, .shell-enquiry h2 { font-family: var(--shell-heading); }
 .footer .footer-brand { color: white; }
@@ -171,4 +171,25 @@ html:lang(hi) #contact a.btn-whatsapp:is(:hover,:focus) {
 @media (max-width: 40rem), (max-width: 992px) and (max-height: 32rem) and (pointer: coarse) {
   .header .shell-survey-form { display: none; }
   .header .shell-survey-phone { display: inline-flex; }
+}
+
+/* Fixed contact controls stay outside the scrolling page and navigation. */
+.contact-actions.shell-actions {
+  position: fixed;
+  right: max(.75rem, env(safe-area-inset-right, 0px));
+  bottom: max(.75rem, env(safe-area-inset-bottom, 0px));
+  max-width: calc(100% - 1.5rem);
+  isolation: isolate;
+  transition: none;
+}
+.contact-actions.shell-actions[hidden] { display: none; }
+@media (min-width: 993px) {
+  .contact-actions.shell-actions {
+    left: max(1rem, env(safe-area-inset-left, 0px));
+    right: auto;
+    bottom: max(1rem, env(safe-area-inset-bottom, 0px));
+    flex-direction: column;
+    border-radius: 1.15rem;
+  }
+  .contact-actions.shell-actions a { border-radius: .95rem; }
 }

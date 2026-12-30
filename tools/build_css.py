@@ -63,30 +63,62 @@ def minify_css(source):
     return ''.join(out).strip() + '\n'
 
 
-def build():
-    sources = [ROOT / 'style.css'] + sorted((ROOT / 'css').glob('*.css'))
+def build(check=False):
+    """Build CSS and version local styles and scripts on both language trees."""
     versions = {}
+    changes = []
+
+    def record(path, data):
+        if path.is_file() and path.read_bytes() == data:
+            return
+        changes.append(path.relative_to(ROOT).as_posix())
+        if not check:
+            path.write_bytes(data)
+
+    def version(path, data):
+        url = '/' + path.relative_to(ROOT).as_posix()
+        versions[url] = hashlib.sha256(data).hexdigest()[:12]
+
+    sources = [ROOT / 'style.css'] + sorted((ROOT / 'css').glob('*.css'))
     for source in sources:
         if source.name.endswith('.min.css'):
             continue
         compiled = minify_css(source.read_text(encoding='utf-8')).encode('utf-8')
         target = source.with_name(source.stem + '.min.css')
-        target.write_bytes(compiled)
-        versions['/' + target.relative_to(ROOT).as_posix()] = hashlib.sha256(compiled).hexdigest()[:12]
-    for page in ROOT.glob('*.html'):
-        original = page.read_bytes().decode('utf-8')
-        def replace_link(match):
-            url = match.group(1).split('?', 1)[0]
-            if url == '/style.css':
-                url = '/style.min.css'
-            if url not in versions:
-                return match.group(0)
-            return 'href="' + url + '?v=' + versions[url] + '"'
-        updated = re.sub(r'href="([^\"]+\.css(?:\?[^\"]*)?)"', replace_link, original)
-        if updated != original:
-            page.write_bytes(updated.encode('utf-8'))
-    print('Built ' + str(len(versions)) + ' CSS files; stylesheet versions updated.')
+        record(target, compiled)
+        version(target, compiled)
+
+    directories = (ROOT, ROOT / 'hi')
+    for directory in directories:
+        for script in directory.glob('*.js'):
+            version(script, script.read_bytes())
+
+    def replace_link(match):
+        url = match['url']
+        if url == '/style.css':
+            url = '/style.min.css'
+        if url not in versions:
+            return match.group(0)
+        return f'{match["attr"]}="{url}?v={versions[url]}"'
+
+    asset = re.compile(r'(?P<attr>href|src)="(?P<url>/[^"?]+\.(?:css|js))(?:\?v=[^"]*)?"')
+    excluded = set((ROOT / '.assetsignore').read_text(encoding='utf-8').splitlines())
+    for directory in directories:
+        for page in sorted(directory.glob('*.html')):
+            if page.relative_to(ROOT).as_posix() in excluded:
+                continue
+            original = page.read_bytes().decode('utf-8')
+            updated = asset.sub(replace_link, original)
+            if updated != original:
+                record(page, updated.encode('utf-8'))
+
+    if check and changes:
+        raise SystemExit('Outdated assets or pages\n' + '\n'.join(changes))
+    print(f'Checked {len(versions)} assets. Files changed: {len(changes)}')
 
 
 if __name__ == '__main__':
-    build()
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--check', action='store_true', help='Report stale files without writing.')
+    build(parser.parse_args().check)

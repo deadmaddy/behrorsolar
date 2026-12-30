@@ -70,12 +70,17 @@ python tools/build_css.py
 ```
 
 The builder uses Python 3's standard library, generates minified
-stylesheets and updates their content-based versions in HTML links.
+stylesheets and updates CSS and JavaScript versions on English and Hindi pages.
+Run it after changing either CSS or JavaScript. Use
+`python tools/build_css.py --check` to verify the output without writing files.
 No additional Python packages are required.
 
-Publish the updated HTML together with its `.min.css` assets,
+Publish the updated HTML, JavaScript and minified CSS together,
 preserving the `css/` directory. Keep the readable sources and builder
 in the repository for future edits.
+
+Unused image and stylesheet files remain in Git. Remove a file's entry from
+`.assetsignore` before reusing it on a page.
 
 The builder is excluded from Cloudflare static assets by
 `.assetsignore`.

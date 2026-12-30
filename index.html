@@ -49,18 +49,18 @@
 <link rel="manifest" href="/site.webmanifest">
 
 <link rel="preload" as="font" type="font/woff2" href="/fonts/inter-latin-400-normal.woff2" crossorigin>
-<link rel="stylesheet" href="/style.min.css?v=9d3a26f8b135">
+<link rel="stylesheet" href="/style.min.css?v=96211a2dfa86">
 
 
 
 
 
-<script src="/site.js?v=e9ea1d0384f4" defer onerror="document.documentElement.classList.remove('nav-pending')"></script>
-<script src="/finder.js?v=910eccc17e80" defer></script>
+<script src="/site.js?v=073e30159972" defer onerror="document.documentElement.classList.remove('nav-pending')"></script>
+<script src="/finder.js?v=06e169d5bc5d" defer></script>
 <link rel="alternate" hreflang="en" href="https://behrorsolar.in/">
 <link rel="alternate" hreflang="hi" href="https://behrorsolar.in/hi/">
-<link rel="stylesheet" href="/css/shell.min.css?v=11f42cc7c44d">
-<link rel="stylesheet" href="/css/homepage.min.css?v=edcbf0337e0f">
+<link rel="stylesheet" href="/css/shell.min.css?v=87a7d17f3f43">
+<link rel="stylesheet" href="/css/homepage.min.css?v=348d33e63d20">
 <link rel="stylesheet" href="/css/on-grid.min.css?v=c52836ddf8db">
 <script src="/on-grid.js?v=5406f44a307d" defer></script>
 </head>
@@ -75,7 +75,7 @@
 
 <div class="logo-area">
 <a href="/" aria-label="Behror Solar — Home">
-<img src="/images/behror-solar-logo.png" alt="Behror Solar — Engineered Rooftop Solar Solutions" class="header-bs-logo" width="183" height="53">
+<img src="/images/behror-solar-logo.png" srcset="/images/responsive/behror-solar-logo-184.webp 184w, /images/responsive/behror-solar-logo-224.webp 224w, /images/behror-solar-logo.png 366w" sizes="(max-width: 23rem) 5rem, (max-width: 600px) 6.4rem, clamp(8rem, 17vw, 11.44rem)" alt="Behror Solar — Engineered Rooftop Solar Solutions" class="header-bs-logo" width="183" height="53">
 </a>
 </div>
 
@@ -115,7 +115,7 @@
 </button>
 
 <a class="shell-language" href="/hi/" lang="hi">हिंदी</a>
-<a href="#contact" class="shell-survey shell-survey-form">Book a survey</a><a href="https://wa.me/919414453454?text=Hello%2C%20I%20would%20like%20to%20book%20a%20solar%20site%20survey." class="shell-survey shell-survey-phone" aria-label="Book a site survey on WhatsApp">Book a survey</a>
+<a href="#contact" class="shell-survey shell-survey-form">Book a survey</a><a href="https://wa.me/919414453454?text=Hello%2C%20I%20would%20like%20to%20book%20a%20solar%20site%20survey." class="shell-survey shell-survey-phone" aria-label="Book a survey on WhatsApp">Book a survey</a>
 
 </div>
 </header>
@@ -128,10 +128,9 @@
 </div></div></section><div class="hp-wrap"><div class="hp-finder" id="system-finder">
 <h2>Find my solar system</h2>
 <form id="finder-form" hidden><label>Property type<select name="property"><option value="home">Residential</option><option value="business">Commercial</option><option value="industry">Industrial</option></select></label>
-<label data-res>Estimate from<select name="method"><option value="units">Units</option><option value="bill">Bill (₹)</option></select></label>
-<label data-res><span id="amount-label">Average monthly units</span><input name="amount" inputmode="decimal" type="number" step="any" min="0.01" required></label>
-<label data-tariff hidden>Estimated ₹ per unit<input name="tariff" inputmode="decimal" type="number" min="0.01" step="any" value="8"></label>
-<label data-res>Town or village<input name="locality" autocomplete="address-level2" maxlength="80" pattern=".*\S.*" required></label>
+<label data-res>Estimate from<select name="method" autocomplete="off"><option value="bill" selected>Bill amount (₹)</option><option value="units">Units</option></select></label>
+<label data-res><span id="amount-label">Average monthly bill (₹)</span><input name="amount" autocomplete="off" inputmode="decimal" type="number" step="any" min="0.01" required></label>
+<label>Town or village (optional)<input name="locality" autocomplete="address-level2" maxlength="80"></label>
 <label data-res>Power-cut backup?<select name="backup"><option value="no">No</option><option value="yes">Yes</option></select></label>
 <button class="hp-button">Find my system</button></form>
 <div id="finder-result" aria-live="polite"></div>
@@ -139,7 +138,7 @@
 <nav class="hp-quick" aria-label="Compare systems"><a href="/3kw-solar-system">3 kW</a><a href="/5kw-solar-system">5 kW</a><a href="/10kw-solar-system">10 kW</a><a href="/hybrid-solar-behror-neemrana">Hybrid</a><a href="/commercial-solar">Commercial</a></nav></div></div><div class="hp-wrap"><div class="hp-track"><strong>Global Green Energy · Verified Track Record</strong><span><b>602</b> installations</span><span><b>2,881</b> kWp</span><small><a href="https://pmsuryaghar.gov.in">PM Surya Ghar</a> · 6 Dec 2026<br><a href="/about">Company-wide vendor figures</a></small></div></div><section id="pm-surya-ghar" class="hp-section"><div class="hp-wrap hp-subsidy"><div><h2>Could your electricity bill come to ₹0?</h2><p class="hp-total">Up to ₹95,000*</p><p>Eligible homes can receive up to ₹78,000 in central subsidy. Check separately with your DISCOM whether your connection qualifies for Rajasthan’s ₹17,000 under the solar-linked 150-unit scheme.</p><a href="/pm-surya-ghar">Check subsidy eligibility →</a><p class="hp-quick"><a href="#contact">Get My Free Quote</a><a href="https://wa.me/919414453454?text=Hi%2C%20can%20we%20discuss%20a%20zero%20bill%3F%20%28Homepage%29">Can we talk about a zero bill?</a></p></div><div><div class="hp-scroll" tabindex="0" role="region" aria-label="3 kW rooftop solar comparison"><table><caption>3 kW rooftop solar comparison</caption><thead><tr><th scope="col">System</th><th scope="col">Full price</th><th scope="col">After central CFA</th><th scope="col">After both benefits</th></tr></thead><tbody><tr><th scope="row">Tata Power Solaroof</th><td>₹1,90,000</td><td>₹1,12,000</td><td>₹95,000</td></tr><tr><th scope="row">Premier Energies</th><td>₹1,70,000</td><td>₹92,000</td><td>₹75,000</td></tr></tbody></table></div><p class="hp-note">*Budget for the full price including GST. The other columns show your cost after you receive the benefits. A ₹0 bill depends on generation, usage, fixed charges and billing adjustments. <a href="/3kw-solar-system#bill-evidence">See how adjustments brought three bills to ₹0</a>.</p></div></div></section><section id="services" class="hp-section "><div class="hp-wrap"><h2>Solar solutions for every property</h2><nav class="hp-services" aria-label="Solar services"><a href="/3kw-solar-system">Residential solar</a><a href="/commercial-solar">Commercial & industrial</a><a href="/hybrid-solar-behror-neemrana">Hybrid solar</a><a href="/solar-battery">Battery & backup</a></nav></div></section><section class="hp-section "><div class="hp-wrap"><h2>What changes between Tata and Premier?</h2><p class="hp-description">Compare the panel count, total capacity and inverter on each quote. Then ask who handles a fault and who pays for parts, labour and travel.</p><div class="hp-brands"><article><h3>Tata Power Solaroof</h3><p>Official Tata installation, Tata-supplied components and a five-year full-system BOS warranty from Tata.</p><a href="/tata-power-solaroof-warranty">Read the Tata warranty guide →</a></article><article><h3>Premier Energies</h3><p>Premier modules with Eastman, Cathode or Polycab inverter options by quotation. Global Green Energy provides five years of O&M support.</p><a href="#contact">Request a custom quotation →</a></article></div></div></section><section class="partner-strip" aria-labelledby="tata-national-heading">
 <div class="container partner-strip-inner">
 <div class="partner-strip-logo">
-<img src="/images/tata-power-solaroof-logo.png" alt="Tata Power Solaroof" loading="lazy" decoding="async" width="304" height="48">
+<img src="/images/tata-power-solaroof-logo.png" srcset="/images/responsive/tata-power-solaroof-logo-304.webp 304w, /images/responsive/tata-power-solaroof-logo-448.webp 448w, /images/tata-power-solaroof-logo.png 608w" sizes="auto, (max-width: 360px) 84vw, 304px" alt="Tata Power Solaroof" loading="lazy" decoding="async" width="304" height="48">
 <h2 id="tata-national-heading">Tata Power Solaroof <span>— National Scale</span></h2>
 </div>
 <div class="partner-strip-stats">
@@ -162,7 +161,7 @@
 <details><summary>How do kW turn into units on my bill?</summary><ul class="og-notes"><li>Panels make DC electricity. The inverter converts it to AC for your home. The generation meter measures all of that output.</li><li>Your appliances use the solar power available. If a cloud cuts output to 1 kW while you use 3 kW, the grid supplies 2 kW.</li><li>The net meter records only what you import and export. At a steady 2 kW for half an hour, you import 1 kWh, or one unit.</li></ul></details>
 </div>
 <p class="og-caption">The inverter feeds the generation meter. From there power can go to your home or through the net meter to the grid. These examples show power at one moment with the grid available. A standard on-grid system shuts down during a power cut.</p>
-</div><p><a href="/jvvnl-net-metering-rajasthan">JVVNL net metering, documents and billing</a></p></div></section><section id="why-us" class="hp-section hp-navy"><div class="hp-wrap"><h2>Built for Decades, Not Discounts.</h2><div class="hp-engineering"><img srcset="/images/responsive/10kw-rooftop-solar-alwar-structure-webp-480.webp 480w, /images/responsive/10kw-rooftop-solar-alwar-structure-webp-820.webp 820w, /images/responsive/10kw-rooftop-solar-alwar-structure-webp-1200.webp 1200w, /images/10kw-rooftop-solar-alwar-structure.webp 1600w" sizes="auto, (max-width: 760px) 100vw, (max-width: 1260px) 55vw, 700px" src="/images/10kw-rooftop-solar-alwar-structure.webp" width="800" height="520" loading="lazy" alt="Rooftop solar mounting structure in Alwar" decoding="async"><div><p>Plan for the next time you need to clean the panels, reach the water tank or repair the roof. Ask to see the proposed layout before the structure goes up.</p><ul><li>Where will the supports sit?</li><li>How much space will be left around the stairs?</li><li>What would removal and refitting cost if you add a floor?</li></ul></div></div></div></section><section class="components-section">
+</div><p><a href="/jvvnl-net-metering-rajasthan">JVVNL net metering, documents and billing</a></p></div></section><section id="why-us" class="hp-section hp-navy"><div class="hp-wrap"><h2>Built for Decades, Not Discounts.</h2><div class="hp-engineering"><img srcset="/images/responsive/10kw-rooftop-solar-alwar-structure-webp-480.webp 480w, /images/responsive/10kw-rooftop-solar-alwar-structure-webp-640.webp 640w, /images/responsive/10kw-rooftop-solar-alwar-structure-webp-820.webp 820w, /images/responsive/10kw-rooftop-solar-alwar-structure-webp-1200.webp 1200w, /images/10kw-rooftop-solar-alwar-structure.webp 1600w" sizes="auto, (max-width: 760px) 100vw, (max-width: 1260px) 55vw, 700px" src="/images/10kw-rooftop-solar-alwar-structure.webp" width="800" height="520" loading="lazy" alt="Rooftop solar mounting structure in Alwar" decoding="async"><div><p>Plan for the next time you need to clean the panels, reach the water tank or repair the roof. Ask to see the proposed layout before the structure goes up.</p><ul><li>Where will the supports sit?</li><li>How much space will be left around the stairs?</li><li>What would removal and refitting cost if you add a floor?</li></ul></div></div></div></section><section class="components-section">
 <div class="container">
 
 <div class="section-title">
@@ -521,14 +520,14 @@
 <form action="https://api.web3forms.com/submit" method="POST">
 <input type="hidden" name="access_key" value="bf939dc6-8712-4731-8924-e3915a9f9ce4">
 <input type="hidden" name="subject" value="New Site Survey Request — Behror Solar Website">
-<input type="hidden" name="redirect" value="https://behrorsolar.in/thank-you.html">
+<input type="hidden" name="redirect" value="https://behrorsolar.in/thank-you">
 <input type="hidden" name="from_name" value="Behror Solar Website">
 <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
 
 
 <div class="form-row">
 <label for="cf-name">Full Name (required)</label>
-<input type="text" id="cf-name" name="Name" required autocomplete="name">
+<input type="text" id="cf-name" name="Name" required autocomplete="name" pattern=".*\S.*" title="Enter your name.">
 </div>
 
 <div class="form-row">

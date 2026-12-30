@@ -122,6 +122,13 @@
   document.documentElement.classList.remove('nav-pending');
 
 })();
+// A failed finder download must leave the comparison links accessible.
+if (document.getElementById('finder-form')) {
+  window.addEventListener('load', () => {
+    document.querySelector('#finder-form[hidden]')?.remove();
+  }, {once: true});
+}
+
 // Keep the native POST and redirect for browsers without progressive enhancement.
 (() => {
   if (!window.fetch || !window.AbortController || !window.FormData ||
@@ -193,6 +200,7 @@
     const timeout = setTimeout(() => controller.abort(), 15000);
     try {
       const data = new FormData(form);
+      data.set('Name', data.get('Name').trim());
       // The provider must return JSON. Keep the native redirect in the HTML.
       data.delete('redirect');
       disabled = Array.from(form.elements).filter(el => !el.disabled && el.matches('input,select,button,textarea'));
@@ -226,27 +234,39 @@
   });
 })();
 
-// Keep quick contact stable as the mobile browser chrome expands or collapses.
-// Watch whole contact regions, never individual links or the bar's own geometry.
+// Keep the bar fixed. Use separate entry and exit thresholds so mobile
+// browser chrome resizing near the contact section cannot toggle it repeatedly.
 (() => {
   const bar = document.querySelector('.contact-actions');
-  if (!bar || !window.IntersectionObserver) return;
-  const visibleRegions = new Set();
+  if (!bar) return;
+  document.documentElement.classList.add('contact-ready');
+  const nearContact = new Set();
   function sync() {
     const active = document.activeElement;
-    const editing = active && active.closest('form');
-    const hide = !bar.contains(active) && (visibleRegions.size > 0 || Boolean(editing));
+    const editing = active?.matches('textarea, input:not([type=hidden],[type=radio],[type=checkbox],[type=range])');
+    // Short guides and utility pages can include the contact section above the fold.
+    const atEnd = nearContact.size > 0 && window.scrollY > 96;
+    const hide = !bar.contains(active) && (atEnd || editing);
     if (bar.hidden !== hide) bar.hidden = hide;
   }
-  const observer = new IntersectionObserver(entries => {
-    for (const entry of entries) {
-      if (entry.isIntersecting) visibleRegions.add(entry.target);
-      else visibleRegions.delete(entry.target);
-    }
-    sync();
-  });
-  document.querySelectorAll('#contact, footer').forEach(region => observer.observe(region));
-  document.documentElement.classList.add('contact-ready');
+  if (window.IntersectionObserver) {
+    const enter = new IntersectionObserver(entries => {
+      for (const e of entries) if (e.isIntersecting) nearContact.add(e.target);
+      sync();
+    }, {rootMargin: '0px 0px -112px'});
+    const leave = new IntersectionObserver(entries => {
+      for (const e of entries) if (!e.isIntersecting) nearContact.delete(e.target);
+      sync();
+    });
+    document.querySelectorAll('#contact, footer').forEach(region => {
+      enter.observe(region);
+      leave.observe(region);
+    });
+  }
+  document.addEventListener('scroll', () => {
+    if (nearContact.size) sync();
+  }, {passive: true});
   document.addEventListener('focusin', sync);
   document.addEventListener('focusout', () => queueMicrotask(sync));
+  window.addEventListener('pageshow', sync);
 })();

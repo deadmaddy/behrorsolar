@@ -5,7 +5,7 @@
   Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
   X-Frame-Options: SAMEORIGIN
   Cross-Origin-Opener-Policy: same-origin-allow-popups
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-EOqFp9oQ3SzKzvJXvqZg0DWaGi5R40VIDjFFB5B5Pzw=' 'sha256-DBkbihmVTP5nKDuoJUvgW+NEgqhWe4VqzXVu7r8wbms=' 'unsafe-hashes' 'sha256-676o48Y7qyAsPbEvXnFzZBvh3WyYMV0w7gwtXZWi+pY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; frame-src https://www.google.com; connect-src 'self' https://api.web3forms.com; form-action 'self' https://api.web3forms.com; object-src 'none'; base-uri 'none'; frame-ancestors 'self'; upgrade-insecure-requests
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/ 'sha256-EOqFp9oQ3SzKzvJXvqZg0DWaGi5R40VIDjFFB5B5Pzw=' 'sha256-DBkbihmVTP5nKDuoJUvgW+NEgqhWe4VqzXVu7r8wbms=' 'unsafe-hashes' 'sha256-676o48Y7qyAsPbEvXnFzZBvh3WyYMV0w7gwtXZWi+pY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; frame-src https://www.google.com; connect-src 'self' https://api.web3forms.com https://cloudflareinsights.com/cdn-cgi/rum; form-action 'self' https://api.web3forms.com; object-src 'none'; base-uri 'none'; frame-ancestors 'self'; upgrade-insecure-requests
 
 /fonts/*
   Cache-Control: public, max-age=31536000, immutable
