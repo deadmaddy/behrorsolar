@@ -1,35 +1,46 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://behrorsolar.in/solar-guides</loc>
-    <lastmod>2026-11-20</lastmod>
-  </url>
-  <url>
-    <loc>https://behrorsolar.in/on-grid-hybrid-off-grid-solar-behror-neemrana</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/og-solar-guides.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://behrorsolar.in/topcon-vs-mono-perc-field-test</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <image:image>
-      <image:loc>https://behrorsolar.in/images/mono-perc-vs-topcon-rooftop-test-og.jpg</image:loc>
+      <image:loc>https://behrorsolar.in/images/mono-perc-vs-topcon-rooftop-test-960.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://behrorsolar.in/images/topcon-generation-21-august-2026.png</image:loc>
+      <image:loc>https://behrorsolar.in/images/generation-tata-3kw-alwar-september-october-2026.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://behrorsolar.in/images/17unitsmonoperc.jpg</image:loc>
+      <image:loc>https://behrorsolar.in/images/generation-3kw-behror-september-2026-month.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://behrorsolar.in/images/field-test-topcon-27aug.png</image:loc>
+      <image:loc>https://behrorsolar.in/images/generation-budget-monoperc-3kw-behror-september-2026.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://behrorsolar.in/images/field-test-monoperc-27aug.png</image:loc>
+      <image:loc>https://behrorsolar.in/images/mono-perc-vs-topcon-rooftop-test-og.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/topcon-generation-21-august-2026.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/field-test-budget-monoperc-21aug.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/field-test-topcon-27aug.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/field-test-monoperc-27aug.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://behrorsolar.in/tata-power-solaroof-warranty</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <image:image>
       <image:loc>https://behrorsolar.in/images/tata-solaroof-warranty-certificate-redacted.webp</image:loc>
     </image:image>
@@ -42,11 +53,57 @@
   </url>
   <url>
     <loc>https://behrorsolar.in/trydan-tech-battery</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <image:image>
-      <image:loc>https://behrorsolar.in/images/trydan-tech-100ah-battery.jpg</image:loc>
+      <image:loc>https://behrorsolar.in/images/responsive/trydan-tech-100ah-battery-jpg-1200.webp</image:loc>
     </image:image>
   </url>
-  <url><loc>https://behrorsolar.in/hi/pm-surya-ghar</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://behrorsolar.in/5kw-solar-winter-generation-rajasthan</loc><lastmod>2026-11-20</lastmod><image:image><image:loc>https://behrorsolar.in/images/5kw-winter-generation-31-day-chart.webp</image:loc></image:image><image:image><image:loc>https://behrorsolar.in/images/5kw-winter-generation-total.webp</image:loc></image:image><image:image><image:loc>https://behrorsolar.in/images/5kw-winter-inverter-rating.webp</image:loc></image:image></url>
+  <url>
+    <loc>https://behrorsolar.in/hi/pm-surya-ghar</loc>
+    <lastmod>2026-12-30</lastmod>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/5kw-teachers-colony-behror.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://behrorsolar.in/5kw-solar-winter-generation-rajasthan</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/5kw-winter-generation-31-day-chart.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/5kw-winter-generation-total.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/5kw-winter-inverter-rating.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://behrorsolar.in/jvvnl-net-metering-rajasthan</loc>
+    <lastmod>2026-12-30</lastmod>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/og-jvvnl-net-metering.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://behrorsolar.in/solar-loan-emi-guide</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/og-solar-loan-emi.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://behrorsolar.in/solar-maintenance-guide-rajasthan</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/og-solar-maintenance.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://behrorsolar.in/hi/solar-guides</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/og-hi-solar-guides.jpg</image:loc>
+    </image:image>
+  </url>
 </urlset>

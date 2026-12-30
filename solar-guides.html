@@ -4,23 +4,25 @@
 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
 <script>document.documentElement.classList.add('nav-pending');</script>
 
-<title>Solar Guides: Prices, Subsidy &amp; Real Tests | Behror Solar</title>
+<title>Solar Guides: Prices &amp; Field Tests | Behror Solar</title>
 
 <meta name="description" content="Explore Rajasthan solar prices, PM Surya Ghar, panel comparisons and real generation tests. Compare system sizes and battery backup before you buy.">
-<meta name="keywords" content="solar guides Behror, solar advice Neemrana, PM Surya Ghar guide, TOPCon vs Mono PERC, DCR solar panels, rooftop solar Rajasthan guide">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="Mahendra Yadav">
 <meta name="format-detection" content="telephone=no">
 
 <link rel="canonical" href="https://behrorsolar.in/solar-guides">
+<link rel="alternate" hreflang="en" href="https://behrorsolar.in/solar-guides">
+<link rel="alternate" hreflang="hi" href="https://behrorsolar.in/hi/solar-guides">
 
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://behrorsolar.in/solar-guides">
 <meta property="og:site_name" content="Behror Solar">
 <meta property="og:locale" content="en_IN">
-<meta property="og:title" content="Solar Guides: Prices, Subsidy &amp; Real Tests | Behror Solar">
+<meta property="og:title" content="Solar Guides: Prices &amp; Field Tests | Behror Solar">
 <meta property="og:description" content="Explore Rajasthan solar prices, PM Surya Ghar, panel comparisons and real generation tests. Compare system sizes and battery backup before you buy.">
 <meta property="og:image" content="https://behrorsolar.in/images/og-solar-guides.jpg">
 <meta property="og:image:type" content="image/jpeg">
@@ -30,10 +32,10 @@
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@BehrorSolar">
-<meta name="twitter:title" content="Solar Guides: Prices, Subsidy &amp; Real Tests | Behror Solar">
+<meta name="twitter:title" content="Solar Guides: Prices &amp; Field Tests | Behror Solar">
 <meta name="twitter:description" content="Explore Rajasthan solar prices, PM Surya Ghar, panel comparisons and real generation tests. Compare system sizes and battery backup before you buy.">
 <meta name="twitter:image" content="https://behrorsolar.in/images/og-solar-guides.jpg">
-<meta name="twitter:image:alt" content="Behror Solar — Solar Guides for Behror and Neemrana">
+<meta name="twitter:image:alt" content="Behror Solar — Solar Guides: honest, practical solar advice for Behror and Neemrana">
 
 <meta name="theme-color" content="#0B1320">
 
@@ -43,16 +45,18 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 
-<link rel="preload" as="image" href="/images/behror-solar-logo.png">
-<link rel="stylesheet" href="/style.min.css?v=8cb1d2882c47">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Public+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Public+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap"></noscript>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/inter-latin-400-normal.woff2" crossorigin>
+<link rel="stylesheet" href="/style.min.css?v=9d3a26f8b135">
+
+
+
 
 <link rel="stylesheet" href="/css/solar-guides.min.css?v=ac5504fa6b28">
 
-<script src="/site.js?v=d134f29482d2" defer onerror="document.documentElement.classList.remove('nav-pending')"></script>
+<script src="/site.js?v=7a88c99b50a1" defer onerror="document.documentElement.classList.remove('nav-pending')"></script>
+<link rel="stylesheet" href="/css/shell.min.css?v=8f40c3c99b4d">
+<link rel="stylesheet" href="/css/guides.min.css?v=6d32e991bf46">
+<script src="/guides.js?v=7faba0660ddc" defer></script>
 </head>
 
 <body>
@@ -70,7 +74,7 @@
 
 <nav id="main-nav" aria-label="Main navigation">
 <ul>
-<li><a href="/">Home</a></li>
+<li><a href="/commercial-solar">Commercial</a></li>
 <li class="has-submenu">
 <details class="nav-dropdown">
 <summary class="nav-parent">Residential <span aria-hidden="true">&#9662;</span></summary>
@@ -93,7 +97,7 @@
 </details>
 </li>
 <li><a href="/pm-surya-ghar">Subsidy</a></li>
-<li><a href="/solar-guides">Guides</a></li>
+<li><a href="/solar-guides" aria-current="page">Guides</a></li>
 </ul>
 </nav>
 
@@ -103,108 +107,122 @@
 <span class="nav-toggle-bar"></span>
 </button>
 
-<a href="tel:+919414453454" class="nav-cta" aria-label="Call Behror Solar" title="Call Behror Solar"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.15 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1C10.29 21 3 13.71 3 4.5 3 3.95 3.45 3.5 4 3.5h3.5c.55 0 1 .45 1 1 0 1.24.2 2.45.57 3.57.12.35.03.75-.24 1.02l-2.21 2.2z"></path></svg></a>
+<a class="shell-language" href="/hi/" lang="hi">हिंदी</a>
+<a href="#contact" class="shell-survey">Book a survey</a>
 
-</div>
-<div class="partner-row container">
-<img src="/images/gge-tata-header-logo.png" alt="Authorized Tata Power Solaroof Channel Partner — Global Green Energy" class="partner-row-logo" width="338" height="36">
 </div>
 </header>
 
-<main id="main-content">
-
-<nav aria-label="Breadcrumb" class="breadcrumb-nav">
+<main id="main-content" class="reader directory"><nav aria-label="Breadcrumb" class="breadcrumb-nav">
 <div class="container">
 <a href="/">Home</a> <span aria-hidden="true">/</span>
 <span>Solar Guides</span>
 </div>
-</nav>
+</nav><header class="reader-head"><div class="reader-width">
+<h1>Solar guides &amp; resources</h1><p>Comparing two quotes? Start with the same-roof panel test. Checking a dip in generation? Open the 31-day inverter record. For backup, see what was running during our nine-hour battery test.</p>
+<div id="discover" hidden><label><span class="visually-hidden">Search guides, reviews and field tests</span>
+<input type="search" id="guide-search" placeholder="Search solar guides" autocomplete="off"></label>
+<div role="group" aria-label="Filter by topic"><button type="button" data-topic="0" aria-pressed="true">All resources</button><button type="button" data-topic="1" aria-pressed="false">Getting started</button><button type="button" data-topic="2" aria-pressed="false">Subsidy &amp; policy</button><button type="button" data-topic="3" aria-pressed="false">Solar technology</button><button type="button" data-topic="4" aria-pressed="false">Battery &amp; backup</button><button type="button" data-topic="5" aria-pressed="false">Field tests</button></div></div>
+</div></header><div class="reader-width">
+<div id="resource-status" role="status" aria-live="polite"></div>
+<div id="resources"><article class="resource" data-topics="53" id="field-notes">
+<a href="/topcon-vs-mono-perc-field-test"><div class="resource-image"><img srcset="/images/responsive/mono-perc-vs-topcon-rooftop-test-960-webp-480.webp 480w, /images/responsive/mono-perc-vs-topcon-rooftop-test-960-webp-820.webp 820w, /images/mono-perc-vs-topcon-rooftop-test-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1260px) 55vw, 700px" fetchpriority="high" src="/images/mono-perc-vs-topcon-rooftop-test-960.webp" alt="" width="960" height="504"></div>
+<div class="resource-text"><span class="reader-label">Featured field test</span><h2>TOPCon vs Mono PERC on the same Behror roof</h2>
+<p>On one Behror roof, the larger TOPCon array produced more units in September 2026. Compare the output per installed kWp, then see why the Tata record from Alwar City belongs in a separate comparison.</p><strong>Read the field test →</strong></div></a></article><article class="resource" data-topics="5">
+<a href="/5kw-solar-winter-generation-rajasthan"><div class="resource-image"><img loading="lazy" src="/images/5kw-winter-generation-31-day-chart.webp" alt="" width="960" height="504" decoding="async"></div>
+<div class="resource-text"><span class="reader-label">Field tests</span><h2>5 kW Solar Generation in Winter: 31 Days of Real Data from Alwar–Behror</h2>
+<p>The inverter on a 5 kWp Tata roof recorded 616.50 units from 13 October to 12 November 2026, averaging 19.89 a day. See the daily readings before using that average to judge your own system.</p><strong>Read the generation field note →</strong></div></a></article><article class="resource" data-topics="45" id="trydan-battery-review">
+<a href="/trydan-tech-battery"><div class="resource-image"><img srcset="/images/responsive/trydan-tech-100ah-battery-640-webp-480.webp 480w, /images/responsive/trydan-tech-100ah-battery-640-webp-640.webp 640w" sizes="auto, (max-width: 760px) 100vw, (max-width: 1260px) 55vw, 700px" loading="lazy" src="/images/trydan-tech-100ah-battery-640.webp" alt="" width="960" height="504" decoding="async"></div>
+<div class="resource-text"><span class="reader-label">Battery &amp; backup</span><h2>TRYDAN TECH 100Ah LiFePO₄ battery review</h2>
+<p>We paid ₹17,700 including GST plus ₹1,400 for transport. Our 2017 Luminous Zelio 1100 spent four of the nine hours on standby. See the changing loads and the separate 43-hour voltage log.</p><strong>Read the battery review →</strong></div></a><details><summary>Battery test log and documents</summary><a href="/trydan-tech-battery#november-6-update"><strong>Nine-hour test and 43-hour voltage log</strong><span>Follow the dated grid-OFF observations, changing loads and isolated battery readings.</span></a><a href="/trydan-tech-battery#backup-update"><strong>Earlier three-hour backup test</strong><span>Read the preceding backup observations with our 2017 Luminous Zelio 1100 inverter.</span></a><a href="/trydan-tech-battery#warranty-document-update"><strong>Warranty and transport documents</strong><span>See the documents received for our purchase and the details still awaiting completion.</span></a></details></article><article class="resource" data-topics="31">
+<a href="/tata-power-solaroof-warranty"><div class="resource-image"><img loading="lazy" src="/images/tata-solaroof-warranty-certificate-redacted.webp" alt="" width="960" height="504" decoding="async"></div>
+<div class="resource-text"><span class="reader-label">Solar technology</span><h2>Tata Power Solaroof Warranty Guide</h2>
+<p>Check the name and serial numbers on your certificate. Find the claim deadline, exclusions and the contact for a fault.</p><strong>Read the warranty guide →</strong></div></a></article><article class="resource" data-topics="21">
+<a href="/pm-surya-ghar"><div class="resource-image"><img loading="lazy" src="/images/5kw-teachers-colony-behror-640.webp" alt="" width="960" height="504" decoding="async"></div>
+<div class="resource-text"><span class="reader-label">Subsidy &amp; policy</span><h2>PM Surya Ghar Subsidy</h2>
+<p>Check the full price due before subsidy, track your central claim of up to ₹78,000 and check eligibility for Rajasthan’s additional ₹17,000 separately.</p><strong>Read guide →</strong></div></a></article><article class="resource" data-topics="32">
+<a href="/solar-panels-behror-neemrana"><div class="resource-image"><img srcset="/images/responsive/krishna-rooftop-640-jpg-480.webp 480w, /images/responsive/krishna-rooftop-640-jpg-640.webp 640w" sizes="auto, (max-width: 760px) 100vw, (max-width: 1260px) 55vw, 700px" loading="lazy" src="/images/krishna-rooftop-640.webp" alt="" width="960" height="504" decoding="async"></div>
+<div class="resource-text"><span class="reader-label">Solar technology</span><h2>DCR vs Non-DCR Panels</h2>
+<p>Check module certificates and the DCR requirements for residential subsidy eligibility.</p><strong>Read guide →</strong></div></a></article><article class="resource" data-topics="14">
+<a href="/hybrid-solar-behror-neemrana#solar-system-comparison"><div class="resource-image"><img loading="lazy" src="/images/hybrid-solar-8kw-12-panels-salarpur-bhiwadi-640.webp" alt="" width="960" height="504" decoding="async"></div>
+<div class="resource-text"><span class="reader-label">Getting started</span><h2>On-Grid vs Hybrid vs Off-Grid</h2>
+<p>Find out what shuts down during a power cut and when keeping your existing home inverter makes sense.</p><strong>Read guide →</strong></div></a></article><article class="resource" data-topics="1">
+<a href="/3kw-solar-system"><div class="resource-image"><img srcset="/images/responsive/3kw-rooftop-solar-itarana-alwar-webp-480.webp 480w, /images/responsive/3kw-rooftop-solar-itarana-alwar-webp-820.webp 820w, /images/responsive/3kw-rooftop-solar-itarana-alwar-webp-1200.webp 1200w, /images/3kw-rooftop-solar-itarana-alwar.webp 1599w" sizes="auto, (max-width: 760px) 100vw, (max-width: 1260px) 55vw, 700px" loading="lazy" src="/images/3kw-rooftop-solar-itarana-alwar.webp" alt="" width="960" height="504" decoding="async"></div>
+<div class="resource-text"><span class="reader-label">Getting started</span><h2>3 kW Solar System</h2>
+<p>Allow roughly 250–325 sq ft and estimate 360–450 units in 30 days. See three bills where adjustments helped bring the payable amount to ₹0.</p><strong>Read guide →</strong></div></a><div class="resource-text"><a href="/hi/3kw-solar-system" lang="hi"><strong>3 kW की गाइड हिंदी में पढ़ें →</strong></a></div></article><article class="resource" data-topics="1">
+<a href="/5kw-solar-system"><div class="resource-image"><img srcset="/images/responsive/krishna-rooftop-640-jpg-480.webp 480w, /images/responsive/krishna-rooftop-640-jpg-640.webp 640w" sizes="auto, (max-width: 760px) 100vw, (max-width: 1260px) 55vw, 700px" loading="lazy" src="/images/krishna-rooftop-640.webp" alt="" width="960" height="504" decoding="async"></div>
+<div class="resource-text"><span class="reader-label">Getting started</span><h2>5 kW Solar System</h2>
+<p>Allow roughly 400–550 sq ft. Compare two panel layouts and see how the 600–750 unit estimate for 30 days relates to your use.</p><strong>Read guide →</strong></div></a><div class="resource-text"><a href="/hi/5kw-solar-system" lang="hi"><strong>5 kW की गाइड हिंदी में पढ़ें →</strong></a></div></article><article class="resource" data-topics="1">
+<a href="/10kw-solar-system"><div class="resource-image"><img srcset="/images/responsive/alwar-10kw-896-jpg-480.webp 480w, /images/responsive/alwar-10kw-896-jpg-820.webp 820w, /images/responsive/alwar-10kw-896-jpg-896.webp 896w" sizes="auto, (max-width: 760px) 100vw, (max-width: 1260px) 55vw, 700px" loading="lazy" src="/images/responsive/alwar-10kw-896-jpg-896.webp" alt="" width="960" height="504" decoding="async"></div>
+<div class="resource-text"><span class="reader-label">Getting started</span><h2>10 kW Solar System</h2>
+<p>Start with 800–1,100 sq ft of roof and check how much extra generation you can use. Central assistance for an eligible home remains capped at ₹78,000.</p><strong>Read guide →</strong></div></a></article><article class="resource" data-topics="21">
+<a href="/jvvnl-net-metering-rajasthan"><div class="resource-text"><span class="reader-label">Subsidy &amp; policy</span><h2>JVVNL Net Metering in Rajasthan</h2>
+<p>Follow the survey-to-meter timeline, document checklist and why a net-metered bill can still show fixed charges.</p><strong>Read guide →</strong></div></a></article><article class="resource" data-topics="12">
+<a href="/solar-loan-emi-guide"><div class="resource-text"><span class="reader-label">Getting started</span><h2>Solar Loan, EMI &amp; Payback Guide</h2>
+<p>Compare 3 kW, 5 kW and 10 kW costs after subsidy and five questions to ask your lender before signing a solar EMI.</p><strong>Read guide →</strong></div></a></article><article class="resource" data-topics="13">
+<a href="/solar-maintenance-guide-rajasthan"><div class="resource-text"><span class="reader-label">Solar technology</span><h2>Solar Panel Maintenance in Rajasthan</h2>
+<p>Cleaning frequency for dust spells, storm and hail safety checks, and what to do if your app shows zero output.</p><strong>Read guide →</strong></div></a></article></div>
+<button id="reset-guides" type="button" hidden>Clear search and filters</button>
+<div class="reader-invite"><h2>Honest, practical solar advice</h2><p>Explore the generation records, panel comparisons and subsidy guidance above. Have a question you'd like us to answer? <a href="#contact" style="color:var(--gold-deep);font-weight:700">Ask us.</a></p>
+<a class="reader-book" href="#contact">Request a free site survey</a></div></div><section id="contact">
+<div class="shell-enquiry">
+<h2>Send a Message</h2>
+<p>Only name and phone number are required.</p>
+<form action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="bf939dc6-8712-4731-8924-e3915a9f9ce4">
+<input type="hidden" name="subject" value="New Site Survey Request — Behror Solar Website">
+<input type="hidden" name="redirect" value="https://behrorsolar.in/thank-you.html">
+<input type="hidden" name="from_name" value="Behror Solar Website">
+<input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
 
-<section class="guides-hero">
-<div class="hero-grid-overlay"></div>
-<div class="container">
-<div class="guides-hero-inner">
-<div class="guides-eyebrow"><span class="dot"></span>SOLAR GUIDES</div>
-<h1>Honest, practical solar advice</h1>
-<p>No brochures, no jargon. Real tests, real numbers and plain answers from a working installer in the Behror–Neemrana region — so you can decide about solar with data, not marketing.</p>
+
+<div class="form-row">
+<label for="cf-name">Full Name (required)</label>
+<input type="text" id="cf-name" name="Name" required autocomplete="name">
 </div>
+
+<div class="form-row">
+<label for="cf-phone">Phone Number (required)</label>
+<input type="tel" id="cf-phone" name="Phone" required autocomplete="tel" inputmode="tel" pattern="\+?(?:[0-9][ \-]*){9,14}[0-9]" title="Enter a phone number with 10 to 15 digits; spaces, hyphens and a leading + are allowed.">
+</div>
+
+<div class="form-row">
+<label for="cf-location">Location (optional)</label>
+<select id="cf-location" name="Location">
+<option value="" selected>Select your area</option>
+<option>Behror — Urban</option>
+<option>Behror — Rural</option>
+<option>Neemrana — Urban</option>
+<option>Neemrana — Rural</option>
+<option>Bhiwadi</option>
+<option>Kotputli</option>
+<option>Shahjahanpur</option>
+<option>Alwar Region</option>
+<option>Other</option>
+</select>
+</div>
+
+<div class="form-row">
+<label for="cf-type">Property Type (optional)</label>
+<select id="cf-type" name="Property Type">
+<option value="" selected>Select property type</option>
+<option>Residential</option>
+<option>Commercial</option>
+<option>Industrial</option>
+</select>
+</div>
+
+<div class="form-row">
+<label for="cf-message">Message (optional)</label>
+<textarea id="cf-message" name="Message" rows="3" placeholder="Roof size, monthly bill, or anything else useful"></textarea>
+</div>
+
+<button type="submit" class="btn btn-primary form-submit">Request Free Survey</button>
+<p class="form-privacy-notice">By submitting this form, you agree that Behror Solar may use the information provided to respond to your enquiry. See our <a href="/privacy_policy">Privacy Policy</a>.</p>
+
+</form>
 </div>
 </section>
-
-<section class="guides-body">
-<div class="container">
-
-<h2 class="guides-section-label" id="field-notes">Field Notes</h2>
-<div class="guides-list" aria-labelledby="field-notes">
-<a class="guide-card lead" href="/topcon-vs-mono-perc-field-test">
-<span class="gc-tag">Field Note</span>
-<h2>TOPCon vs Mono PERC: why solar quality matters</h2>
-<p>A lower quote can cost more over time. Compare September generation from premium TOPCon and budget Mono PERC on the same roof, plus a separate high-quality Tata Mono PERC record from Alwar City.</p>
-<span class="gc-more">Read the field test →</span>
-</a>
-<a class="guide-card" href="/5kw-solar-winter-generation-rajasthan"><span class="gc-tag">Field Note · Generation Data</span><h2>5 kW Solar Generation in Winter: 31 Days of Real Data from Alwar–Behror</h2><p>31 days of inverter monitoring from a 5 kWp Tata rooftop system in Alwar–Behror: 616.50 units produced, a 19.89-unit daily average, and what the records can and cannot tell us.</p><span class="gc-more">Read the generation field note →</span></a>
-</div><h2 class="guides-section-label">Customer Guides</h2><div class="guides-list">
-<a class="guide-card" href="/tata-power-solaroof-warranty">
-<span class="gc-tag">Customer Guide</span>
-<h2>Tata Power Solaroof Warranty Guide</h2>
-<p>Who registers your Tata warranty, what certificate you should receive, how to verify it and what to do if you need to make a claim.</p>
-<span class="gc-more">Read the warranty guide →</span>
-</a>
-
-</div>
-
-<p class="guides-section-label">TRYDAN battery testing</p>
-<section class="guides-list" id="trydan-battery-review" aria-label="TRYDAN battery testing">
-<a class="guide-card" href="/trydan-tech-battery">
-<span class="gc-tag">Field Note · Battery Testing</span>
-<h2>TRYDAN TECH 100Ah LiFePO₄ battery review</h2>
-<p>Our ₹17,700 battery purchase including GST, charging observations, nine-hour grid-OFF testing and a 43-hour isolated voltage log with a 2017 Luminous Zelio 1100. Manufacturer specifications, measured readings and remaining test limitations.</p>
-<span class="gc-more">Read the battery review →</span>
-</a>
-<div class="explore-grid">
-<a class="explore-card" href="/trydan-tech-battery#november-6-update"><h3>Nine-hour test and 43-hour voltage log</h3><p>Follow the dated grid-OFF observations, changing loads and isolated battery readings.</p></a>
-<a class="explore-card" href="/trydan-tech-battery#backup-update"><h3>Earlier three-hour backup test</h3><p>Read the preceding backup observations with our 2017 Luminous Zelio 1100 inverter.</p></a>
-<a class="explore-card" href="/trydan-tech-battery#warranty-document-update"><h3>Warranty and transport documents</h3><p>See the documents received for our purchase and the details still awaiting completion.</p></a>
-</div>
-</section>
-
-<p class="guides-section-label">More to explore</p>
-<div class="explore-grid">
-<a class="explore-card" href="/pm-surya-ghar">
-<h3>PM Surya Ghar Subsidy</h3>
-<p>Up to ₹78,000 central CFA plus ₹17,000 Rajasthan support for eligible consumers. Eligibility and how to claim it.</p>
-</a>
-<a class="explore-card" href="/solar-panels-behror-neemrana">
-<h3>DCR vs Non-DCR Panels</h3>
-<p>Why the panel you choose decides whether you get the subsidy at all.</p>
-</a>
-<a class="explore-card" href="/on-grid-hybrid-off-grid-solar-behror-neemrana">
-<h3>On-Grid vs Hybrid vs Off-Grid</h3>
-<p>Which system type actually fits your home, your power cuts and your budget.</p>
-</a>
-</div>
-
-<p class="guides-section-label">Choose your system size</p>
-<div class="explore-grid">
-<a class="explore-card" href="/3kw-solar-system">
-<h3>3 kW Solar System</h3>
-<p>The typical home system — about 250 sq ft of roof, ~500 units a month. Cost, subsidy and payback.</p>
-</a>
-<a class="explore-card" href="/5kw-solar-system">
-<h3>5 kW Solar System</h3>
-<p>For larger homes — about 400 sq ft of roof, ~700 units a month. Two offerings and real installs.</p>
-</a>
-<a class="explore-card" href="/10kw-solar-system">
-<h3>10 kW Solar System</h3>
-<p>High-consumption homes. For eligible residential systems above 3 kW, central CFA remains capped at ₹78,000. Cost, savings and payback.</p>
-</a>
-</div>
-
-<p class="guides-note">More guides are on the way — real-world generation logs and the subsidy step-by-step. Have a question you'd like us to answer? <a href="/#contact" style="color:var(--gold-deep);font-weight:700">Ask us.</a></p>
-
-</div>
-</section>
-
 </main>
 
 <footer class="footer">
@@ -212,7 +230,7 @@
 
 <div class="footer-top">
 <div class="footer-brand-col">
-<a href="/" class="footer-logo" aria-label="Behror Solar — Home">
+<a href="/" class="footer-logo">
 <p class="footer-brand">BEHROR SOLAR</p>
 <p>Engineered Rooftop Solar Solutions</p>
 </a>
@@ -247,16 +265,15 @@ X
 <div class="footer-partner-col">
 
 <div class="footer-logos-row">
-<img src="/images/global-green-energy-logo.png" alt="Global Green Energy, Alwar" class="footer-gge-logo" loading="lazy" decoding="async" width="244" height="60">
+<img src="/images/global-green-energy-logo.png" alt="Global Green Energy, Alwar" class="footer-gge-logo" loading="lazy" decoding="async" width="814" height="200">
 </div>
 
 <p class="footer-partner-statement">
-BehrorSolar.in is Global Green Energy's local solar platform for Behror, Neemrana and surrounding areas. Behror Solar was founded and is led by Mahendra Yadav, a partner and investor in Global Green Energy.
+Behror Solar was founded by Mahendra Yadav, a partner and investor in Global Green Energy. Behror Solar works with Global Green Energy on selected projects.
 </p>
 
 <p class="footer-partner-statement">
-Tata Rooftop Solar Channel Partner status can be independently verified
-using Tata Power's Dealer Locator.
+Global Green Energy is an authorised Tata Power Solaroof channel partner. You can verify this using Tata Power's Dealer Locator.
 </p>
 
 <a href="https://www.tatapower.com/renewables/solar-energy/dealer-locator"
@@ -297,11 +314,13 @@ Verify Tata Partner ↗
 <a href="/">Behror</a>
 <a href="/solar-installation-neemrana">Neemrana</a>
 <a href="/solar-installation-kotputli">Kotputli</a>
+<a href="/solar-installation-alwar">Alwar</a>
+<a href="/solar-installation-bhiwadi-tijara">Bhiwadi &amp; Tijara</a>
 </div>
 <div class="footer-group">
 <p class="footer-group-label">Company</p>
 <a href="/about">About</a>
-<a href="/#contact">Contact</a>
+<a href="#contact">Contact</a>
 <a href="/terms_and_conditions">Terms &amp; Conditions</a>
 <a href="/privacy_policy">Privacy Policy</a>
 </div>
@@ -310,14 +329,12 @@ Verify Tata Partner ↗
 </div>
 </footer>
 
-<aside class="contact-actions" aria-label="Quick contact">
-<a href="https://wa.me/919414453454?text=Hi%2C%20I%27m%20interested%20in%20solar%20for%20my%20property." class="contact-action contact-action-whatsapp" aria-label="WhatsApp Behror Solar" target="_blank" rel="noopener noreferrer">
-<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.599 5.393l-.999 3.648 3.889-1.02zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"></path></svg>
-</a>
+<aside class="contact-actions shell-actions" aria-label="Quick contact">
+  <a class="shell-call" href="tel:+919414453454">Call</a>
+  <a class="shell-whatsapp" href="https://wa.me/919414453454?text=Hi%2C%20I%27m%20interested%20in%20solar%20for%20my%20property." target="_blank" rel="noopener noreferrer">WhatsApp</a>
 </aside>
 
-<script type="application/ld+json">
-{
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -335,7 +352,7 @@ Verify Tata Partner ↗
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "TOPCon vs Mono PERC: why solar quality matters",
+            "name": "TOPCon vs Mono PERC on the same Behror roof",
             "url": "https://behrorsolar.in/topcon-vs-mono-perc-field-test"
           },
           {
@@ -347,14 +364,14 @@ Verify Tata Partner ↗
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Tata Power Solaroof Warranty Guide",
-            "url": "https://behrorsolar.in/tata-power-solaroof-warranty"
+            "name": "TRYDAN TECH 100Ah LiFePO₄ battery review",
+            "url": "https://behrorsolar.in/trydan-tech-battery"
           },
           {
             "@type": "ListItem",
             "position": 4,
-            "name": "TRYDAN TECH 100Ah LiFePO₄ battery review",
-            "url": "https://behrorsolar.in/trydan-tech-battery"
+            "name": "Tata Power Solaroof Warranty Guide",
+            "url": "https://behrorsolar.in/tata-power-solaroof-warranty"
           },
           {
             "@type": "ListItem",
@@ -365,14 +382,14 @@ Verify Tata Partner ↗
           {
             "@type": "ListItem",
             "position": 6,
-            "name": "Solar Panels — DCR vs Non-DCR",
+            "name": "DCR vs Non-DCR Panels",
             "url": "https://behrorsolar.in/solar-panels-behror-neemrana"
           },
           {
             "@type": "ListItem",
             "position": 7,
-            "name": "On-Grid vs Hybrid vs Off-Grid Solar",
-            "url": "https://behrorsolar.in/on-grid-hybrid-off-grid-solar-behror-neemrana"
+            "name": "On-Grid vs Hybrid vs Off-Grid",
+            "url": "https://behrorsolar.in/hybrid-solar-behror-neemrana#solar-system-comparison"
           },
           {
             "@type": "ListItem",
@@ -391,15 +408,35 @@ Verify Tata Partner ↗
             "position": 10,
             "name": "10 kW Solar System",
             "url": "https://behrorsolar.in/10kw-solar-system"
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
+            "name": "JVVNL Net Metering in Rajasthan",
+            "url": "https://behrorsolar.in/jvvnl-net-metering-rajasthan"
+          },
+          {
+            "@type": "ListItem",
+            "position": 12,
+            "name": "Solar Loan, EMI & Payback Guide",
+            "url": "https://behrorsolar.in/solar-loan-emi-guide"
+          },
+          {
+            "@type": "ListItem",
+            "position": 13,
+            "name": "Solar Panel Maintenance in Rajasthan",
+            "url": "https://behrorsolar.in/solar-maintenance-guide-rajasthan"
           }
-        ]
+        ],
+        "numberOfItems": 13
       },
       "isPartOf": {
         "@id": "https://behrorsolar.in/#website"
       },
       "breadcrumb": {
         "@id": "https://behrorsolar.in/solar-guides#breadcrumb"
-      }
+      },
+      "inLanguage": "en-IN"
     },
     {
       "@type": "BreadcrumbList",
@@ -423,7 +460,10 @@ Verify Tata Partner ↗
       "@type": "WebSite",
       "@id": "https://behrorsolar.in/#website",
       "name": "Behror Solar",
-      "url": "https://behrorsolar.in/"
+      "url": "https://behrorsolar.in/",
+      "publisher": {
+        "@id": "https://behrorsolar.in/#organization"
+      }
     },
     {
       "@type": [
@@ -432,17 +472,20 @@ Verify Tata Partner ↗
       ],
       "@id": "https://behrorsolar.in/#organization",
       "name": "Behror Solar",
-      "url": "https://behrorsolar.in/"
+      "url": "https://behrorsolar.in/",
+      "founder": {
+        "@id": "https://behrorsolar.in/#mahendra-yadav"
+      }
     },
     {
       "@type": "Person",
       "@id": "https://behrorsolar.in/#mahendra-yadav",
       "name": "Mahendra Yadav",
-      "url": "https://behrorsolar.in/about"
+      "url": "https://behrorsolar.in/about#founder",
+      "jobTitle": "Founder, Behror Solar"
     }
   ]
-}
-</script>
+}</script>
 
 
 

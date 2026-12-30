@@ -1,44 +1,62 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://behrorsolar.in/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image>
-      <image:loc>https://behrorsolar.in/images/our-philosophy.jpg</image:loc>
+      <image:loc>https://behrorsolar.in/images/responsive/krishna-rooftop-1440-jpg-1200.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://behrorsolar.in/images/installation1.jpg</image:loc>
+      <image:loc>https://behrorsolar.in/images/10kw-rooftop-solar-alwar-structure.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://behrorsolar.in/images/installation2.jpg</image:loc>
+      <image:loc>https://behrorsolar.in/images/5kw-laxmi-nagar-kotputli-before-rcc-640.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://behrorsolar.in/images/om-parkash-gothda-3kw.jpg</image:loc>
+      <image:loc>https://behrorsolar.in/images/5kw-solar-sanoli-rooftop-640.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://behrorsolar.in/images/anoop-tijara-5kw.jpg</image:loc>
+      <image:loc>https://behrorsolar.in/images/uttam-singh-jatgaonra-3kw-hybrid.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://behrorsolar.in/images/ramsingh-tijara-5kw.jpg</image:loc>
+      <image:loc>https://behrorsolar.in/images/sapna-ngo-dahikar-fort-alwar-tata-hybrid-installation.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://behrorsolar.in/images/suman-alwar-5kw.jpg</image:loc>
+      <image:loc>https://behrorsolar.in/images/5kw-teachers-colony-behror.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://behrorsolar.in/images/uttam-singh-jatgaonra-3kw-hybrid.jpg</image:loc>
+      <image:loc>https://behrorsolar.in/images/installation1.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/installation2.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/om-parkash-gothda-3kw.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/anoop-tijara-5kw.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/ramsingh-tijara-5kw.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/suman-alwar-5kw.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://behrorsolar.in/about</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <image:image>
-      <image:loc>https://behrorsolar.in/images/pm-surya-ghar-gge-2026-10-05.webp</image:loc>
+      <image:loc>https://behrorsolar.in/images/installation2.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://behrorsolar.in/images/team-sudhir.jpg</image:loc>
+      <image:loc>https://behrorsolar.in/images/gge-portal-2026-12-06.png</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://behrorsolar.in/images/team-mahendra.jpg</image:loc>
+      <image:loc>https://behrorsolar.in/images/team-sudhir.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/team-mahendra.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://behrorsolar.in/images/team-manjeet.jpg</image:loc>
@@ -46,27 +64,75 @@
   </url>
   <url>
     <loc>https://behrorsolar.in/hybrid-solar-behror-neemrana</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <image:image>
-      <image:loc>https://behrorsolar.in/images/uttam-singh-jatgaonra-3kw-hybrid.jpg</image:loc>
+      <image:loc>https://behrorsolar.in/images/hybrid-solar-8kw-12-panels-salarpur-bhiwadi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/sapna-ngo-dahikar-fort-alwar-tata-hybrid-installation.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/sapna-ngo-dahikar-fort-alwar-tata-battery-bank.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/sapna-ngo-dahikar-fort-alwar-tata-inverter-display.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/hybrid-solar-15kw-tapukara-bhiwadi-inverter.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/hybrid-solar-15kw-tapukara-bhiwadi-deye-battery-bank.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/hybrid-solar-ar-residency-tapukra.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/hybrid-solar-ar-residency-tapukra-protection.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/hybrid-solar-salarpur-bhiwadi-inverter-battery.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/neemrana-uttam-install.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/hybrid-solar-tapukra-inverter.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/hybrid-solar-tapukra-dc-protection.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://behrorsolar.in/solar-panels-behror-neemrana</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <image:image>
-      <image:loc>https://behrorsolar.in/images/dcr-cert-tata-mono-perc.jpg</image:loc>
+      <image:loc>https://behrorsolar.in/images/responsive/krishna-rooftop-1440-jpg-1200.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://behrorsolar.in/images/dcr-cert-premier-topcon.jpg</image:loc>
+      <image:loc>https://behrorsolar.in/images/dcr-cert-tata-tp595lg10b.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://behrorsolar.in/images/dcr-cert-utl-mono-perc.jpg</image:loc>
+      <image:loc>https://behrorsolar.in/images/dcr-cert-tata-mono-perc.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/dcr-cert-premier-tgg-g12r-620.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/dcr-cert-premier-topcon.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/dcr-cert-utl-mono-perc.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/janta-rooftop.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://behrorsolar.in/solar-battery</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/sapna-ngo-dahikar-fort-alwar-tata-battery-bank.webp</image:loc>
+    </image:image>
     <image:image>
       <image:loc>https://behrorsolar.in/images/voltra-lv200.jpg</image:loc>
     </image:image>
@@ -77,34 +143,67 @@
       <image:loc>https://behrorsolar.in/images/voltra-lvw4s.jpg</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://behrorsolar.in/images/uttam-singh-jatgaonra-3kw-hybrid.jpg</image:loc>
+      <image:loc>https://behrorsolar.in/images/uttam-singh-jatgaonra-3kw-hybrid.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://behrorsolar.in/pm-surya-ghar</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-30</lastmod>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/5kw-teachers-colony-behror.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://behrorsolar.in/3kw-solar-system</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/3kw-rooftop-solar-itarana-alwar.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/generation-tata-3kw-alwar-september-october-2026.webp</image:loc>
+    </image:image>
     <image:image>
       <image:loc>https://behrorsolar.in/images/generation-3kw-behror-september-2026-month.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://behrorsolar.in/images/om-parkash-gothda-3kw.jpg</image:loc>
+      <image:loc>https://behrorsolar.in/images/om-parkash-gothda-3kw.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://behrorsolar.in/images/uttam-singh-jatgaonra-3kw-hybrid.jpg</image:loc>
+      <image:loc>https://behrorsolar.in/images/uttam-singh-jatgaonra-3kw-hybrid.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://behrorsolar.in/images/3kw-rooftop-solar-itarana-alwar.webp</image:loc>
+      <image:loc>https://behrorsolar.in/images/3kw-solar-huriya-kala-structure-before-rcc.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/3kw-solar-huriya-kala-rcc-bases.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/jvvnl-bill-august-2026-redacted.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/jvvnl-bill-september-2026-redacted.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/jvvnl-bill-october-2026-redacted.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://behrorsolar.in/5kw-solar-system</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <image:image>
-      <image:loc>https://behrorsolar.in/images/anita-salimar-alwar-5kw.jpg</image:loc>
+      <image:loc>https://behrorsolar.in/images/responsive/krishna-rooftop-1440-jpg-1200.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/krishna-inverter.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/5kw-teachers-colony-behror.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/5kw-laxmi-nagar-kotputli-before-rcc.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/anita-salimar-alwar-5kw.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://behrorsolar.in/images/5kw-rooftop-solar-shekpur-ramgarh-alwar.webp</image:loc>
@@ -115,27 +214,145 @@
     <image:image>
       <image:loc>https://behrorsolar.in/images/tata-5kw-kalyanpura-behror-inverter-acdb-dcdb.webp</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/5kw-solar-sanoli-rooftop.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/5kw-solar-sanoli-inverter.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://behrorsolar.in/10kw-solar-system</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/responsive/alwar-10kw-896-jpg-896.webp</image:loc>
+    </image:image>
     <image:image>
       <image:loc>https://behrorsolar.in/images/10kw-rooftop-solar-alwar-structure.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://behrorsolar.in/images/hasanpura-kotputli-5kw.jpg</image:loc>
+      <image:loc>https://behrorsolar.in/images/hasanpura-kotputli-5kw.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://behrorsolar.in/images/savitri-devi-kotputli-5kw.jpg</image:loc>
+      <image:loc>https://behrorsolar.in/images/savitri-devi-kotputli-5kw.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://behrorsolar.in/commercial-solar</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <image:image>
       <image:loc>https://behrorsolar.in/images/sapna-ngo-dahikar-fort-alwar-tata-hybrid-installation.webp</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/janta-rooftop.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/janta-equipment.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/janta-modules.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/janta-roof-work.webp</image:loc>
+    </image:image>
   </url>
-  <url><loc>https://behrorsolar.in/hi/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://behrorsolar.in/hi/3kw-solar-system</loc><lastmod>2026-11-16</lastmod></url>
+  <url>
+    <loc>https://behrorsolar.in/hi/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/responsive/krishna-rooftop-1440-jpg-1200.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/10kw-rooftop-solar-alwar-structure.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/om-parkash-gothda-3kw.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/uttam-singh-jatgaonra-3kw-hybrid.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://behrorsolar.in/hi/3kw-solar-system</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/3kw-rooftop-solar-itarana-alwar.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/generation-tata-3kw-alwar-september-october-2026.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/generation-3kw-behror-september-2026-month.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/om-parkash-gothda-3kw.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/uttam-singh-jatgaonra-3kw-hybrid.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/jvvnl-bill-august-2026-redacted.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/jvvnl-bill-september-2026-redacted.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/jvvnl-bill-october-2026-redacted.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://behrorsolar.in/hi/5kw-solar-system</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/responsive/krishna-rooftop-1440-jpg-1200.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/krishna-inverter.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/5kw-teachers-colony-behror.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/5kw-laxmi-nagar-kotputli-before-rcc.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/anita-salimar-alwar-5kw.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/5kw-rooftop-solar-shekpur-ramgarh-alwar.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/tata-5kw-kalyanpura-behror-hdg-structure.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/tata-5kw-kalyanpura-behror-inverter-acdb-dcdb.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/5kw-solar-sanoli-rooftop.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/5kw-solar-sanoli-inverter.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://behrorsolar.in/hi/10kw-solar-system</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/responsive/alwar-10kw-896-jpg-896.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://behrorsolar.in/hi/hybrid-solar-behror-neemrana</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/hybrid-solar-8kw-12-panels-salarpur-bhiwadi.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://behrorsolar.in/hi/solar-battery</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://behrorsolar.in/images/sapna-ngo-dahikar-fort-alwar-tata-battery-bank.webp</image:loc>
+    </image:image>
+  </url>
 </urlset>

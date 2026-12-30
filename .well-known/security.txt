@@ -1,0 +1,4 @@
+Contact: mailto:myadav@behrorsolar.in
+Expires: 2027-11-01T00:00:00Z
+Preferred-Languages: en, hi
+Canonical: https://behrorsolar.in/.well-known/security.txt

@@ -16,21 +16,22 @@ The linked pages provide detailed specifications, evidence and qualifications. I
 
 ## Installation services and systems
 
+- [Solar installation in Alwar](https://behrorsolar.in/solar-installation-alwar): Rooftop solar in Alwar City, Itarana, Salimar, Ramgarh and Dahikar Fort, with local project photographs and the Alwar City Tata generation record.
+- [Solar installation in Bhiwadi & Tijara](https://behrorsolar.in/solar-installation-bhiwadi-tijara): On-grid, hybrid and commercial solar across Bhiwadi, Salarpur, Tapukara and Tijara, with local project photographs.
 - [Solar installation in Kotputli](https://behrorsolar.in/solar-installation-kotputli): Rooftop solar services in Kotputli and nearby rural properties, with existing 5 kW project photographs from Kotputli and Hasanpura.
 
 - [Solar installation in Neemrana](https://behrorsolar.in/solar-installation-neemrana): Residential, commercial and industrial installation in Neemrana, Shahjahanpur and nearby areas, with local project photographs.
 - [Commercial solar](https://behrorsolar.in/commercial-solar): Rooftop solar assessment and installation for commercial properties, institutions and industrial customers; residential subsidy assumptions do not apply to commercial connections.
-- [3 kW solar system](https://behrorsolar.in/3kw-solar-system): Official Tata installation at ₹2,00,000 or custom Premier TOPCon at ₹1,85,000; compare generation records, roof area and residential subsidy-adjusted costs.
-- [5 kW solar system](https://behrorsolar.in/5kw-solar-system): Official Tata installation from ₹3,00,000 or custom Premier TOPCon at ₹2,80,000, for standard single-phase configurations; three-phase is an additional cost confirmed in the quotation.
-- [10 kW solar system](https://behrorsolar.in/10kw-solar-system): Official Tata installation at ₹5,50,000 or custom Premier TOPCon at ₹5,20,000, with three-phase inverters; connection type and upgrade requirements are confirmed during assessment.
+- [3 kW solar system](https://behrorsolar.in/3kw-solar-system): Official Tata installation at ₹1,90,000 or custom Premier TOPCon at ₹1,70,000; compare generation records, roof area and residential subsidy-adjusted costs.
+- [5 kW solar system](https://behrorsolar.in/5kw-solar-system): Official Tata installation from ₹2,85,000 or custom Premier TOPCon at ₹2,70,000, for standard single-phase configurations; three-phase is an additional cost confirmed in the quotation.
+- [10 kW solar system](https://behrorsolar.in/10kw-solar-system): Official Tata installation at ₹5,20,000 or custom Premier TOPCon at ₹5,00,000, with three-phase inverters; connection type and upgrade requirements are confirmed during assessment.
 - [Solar panels — DCR and non-DCR](https://behrorsolar.in/solar-panels-behror-neemrana): Module-specific certificates, wattages and efficiencies, panel comparisons, installed systems and separate bulk supply options.
 - [Solar battery and backup](https://behrorsolar.in/solar-battery): LiFePO₄ storage, kWh/kW sizing, backup circuits and retrofit assessment; the existing inverter and system are assessed before recommending a hybrid-inverter upgrade.
-- [Hybrid solar](https://behrorsolar.in/hybrid-solar-behror-neemrana): Solar, hybrid inverter and battery configurations designed around daytime consumption and power-cut backup requirements.
-- [On-grid vs hybrid vs off-grid](https://behrorsolar.in/on-grid-hybrid-off-grid-solar-behror-neemrana): System-type comparison covering grid dependence, battery backup and local installation considerations.
+- [Hybrid solar](https://behrorsolar.in/hybrid-solar-behror-neemrana): Solar, hybrid inverter and battery configurations designed around daytime consumption and power-cut backup requirements, including an on-grid vs hybrid vs off-grid comparison.
 
 ## Subsidy, warranty and support
 
-- [PM Surya Ghar subsidy guide](https://behrorsolar.in/pm-surya-ghar): Central CFA up to ₹78,000 for eligible residential installations, including systems above 3 kW. The additional ₹17,000 Rajasthan benefit is conditional on eligibility under the solar-linked 150-units-per-month Nishulk Bijli scheme. Existing free-electricity enrollment alone does not confirm payment; state registration, DISCOM eligibility and disbursement require separate checks. Also covers documents, equipment compliance and JVVNL net metering.
+- [PM Surya Ghar subsidy guide](https://behrorsolar.in/pm-surya-ghar): Check household eligibility, required documents, application steps and subsidy payment status. Eligible homes can receive central CFA up to ₹78,000. Rajasthan’s additional ₹17,000 benefit requires separate eligibility under the solar-linked 150-unit scheme. Existing free-electricity enrolment alone does not confirm payment.
 - [Tata Power Solaroof warranty guide](https://behrorsolar.in/tata-power-solaroof-warranty): Registration, certificate verification, component-specific coverage and claims. The reviewed on-grid certificate lists 12-year module product, 30-year module output, 8-year inverter and 5-year other-BOS coverage. Custom-system warranties and service arrangements follow their own quotation and applicable terms.
 
 ## Generation evidence and independent reviews
@@ -41,6 +42,9 @@ The linked pages provide detailed specifications, evidence and qualifications. I
 - [Tata generation — Alwar City](https://behrorsolar.in/3kw-solar-system#tata-generation-alwar): Six 590 W panels, 3.54 kWp DC, recorded 521.1 kWh over 9 September–8 October 2026.
 - [TOPCon generation — Behror](https://behrorsolar.in/3kw-solar-system#september-generation): Six 610 W panels, 3.66 kWp DC, recorded 529.13 kWh over 1–30 September 2026. Different sites, dates and capacities prevent a matched Tata-versus-TOPCon ranking.
 - [TRYDAN TECH battery review](https://behrorsolar.in/trydan-tech-battery): Independent 12.8 V 100 Ah LiFePO₄ observations with a 2017 Luminous inverter, including nine-hour grid-OFF operation and a 43-hour isolated voltage log; not a verified full-capacity test.
+- [JVVNL net metering guide](https://behrorsolar.in/jvvnl-net-metering-rajasthan): Check the survey-to-commissioning timeline, documents, sanctioned load and smart meter requirements. Compare generation and net meter readings, try three interactive examples and understand import, export, surplus credits and remaining bill charges.
+- [Solar loan, EMI & payback guide](https://behrorsolar.in/solar-loan-emi-guide): Subsidy-adjusted residential pricing, five lender questions and illustrative payback ranges.
+- [Solar maintenance guide — Rajasthan](https://behrorsolar.in/solar-maintenance-guide-rajasthan): Cleaning schedule, dust-storm and hail safety, and monitoring troubleshooting.
 - [Solar guides](https://behrorsolar.in/solar-guides): Index of local explainers, equipment guides and dated test records.
 
 ## Optional
@@ -52,4 +56,12 @@ The linked pages provide detailed specifications, evidence and qualifications. I
 
 - [हिंदी मुख्य पेज](https://behrorsolar.in/hi/): स्थानीय सोलर विकल्प और संपर्क।
 - [3 kW सोलर](https://behrorsolar.in/hi/3kw-solar-system): पैकेज, कीमत और मापे हुए रिकॉर्ड।
+- [5 kW सोलर](https://behrorsolar.in/hi/5kw-solar-system): Tata और Premier की कीमतें, मीटर फ़ेज़ और 31 दिन का उत्पादन।
 - [PM Surya Ghar](https://behrorsolar.in/hi/pm-surya-ghar): पात्रता, आवेदन और भुगतान की स्थिति।
+- [नीमराना में सोलर](https://behrorsolar.in/hi/solar-installation-neemrana): नीमराना और शाहजहाँपुर में इंस्टॉलेशन और फ़ोटो।
+- [कोटपूतली में सोलर](https://behrorsolar.in/hi/solar-installation-kotputli): कोटपूतली और आसपास के इलाकों में इंस्टॉलेशन और फ़ोटो।
+
+- [10 kW सोलर](https://behrorsolar.in/hi/10kw-solar-system): बड़े घरों और व्यवसायों के लिए थ्री-फ़ेज़ पैकेज और कीमतें।
+- [हाइब्रिड सोलर](https://behrorsolar.in/hi/hybrid-solar-behror-neemrana): बैकअप वाले Tata हाइब्रिड पैकेज।
+- [सोलर बैटरी](https://behrorsolar.in/hi/solar-battery): LiFePO₄ स्टोरेज और बैकअप साइजिंग।
+- [हिंदी सोलर गाइड](https://behrorsolar.in/hi/solar-guides): हिंदी में उपलब्ध सभी गाइड की सूची।

@@ -73,7 +73,7 @@
 .evidence-callout .ec-label{font-family:'Space Mono',monospace;font-size:0.7rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--gold);margin-bottom:12px;display:block}
 .evidence-callout h3{font-size:1.3rem;color:var(--sand);margin-bottom:12px}
 .evidence-callout p{font-size:0.95rem;color:#D7DCE5;line-height:1.7;margin-bottom:16px;max-width:700px}
-.evidence-callout a.ec-link{color:var(--gold);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(217,164,65,0.4)}
+.evidence-callout a.ec-link{color:var(--gold);font-weight:600;text-decoration:underline;text-decoration-color:rgba(217,164,65,0.4);text-decoration-thickness:1px;text-underline-offset:0.2em}
 .evidence-callout a.ec-link:hover{color:#fff}
 
 /* ── WHAT WE HANDLE (TIMELINE) ───────────────────────── */

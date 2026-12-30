@@ -56,7 +56,7 @@ font-size:0.95rem;
 }
 .skip-link:focus{
 left:0;
-outline:none;
+outline:3px solid transparent;
 box-shadow:0 0 0 3px var(--gold-deep);
 }
 
@@ -588,8 +588,10 @@ color:var(--steel);
 .stats-portal-cite a{
 color:var(--gold-deep);
 font-weight:700;
-text-decoration:none;
-border-bottom:1px solid var(--gold);
+text-decoration:underline;
+text-decoration-color:var(--gold);
+text-decoration-thickness:1px;
+text-underline-offset:0.2em;
 }
 
 .stats-portal-cite a:hover{color:var(--ink);}
@@ -1514,7 +1516,7 @@ resize:vertical;
 .form-row input:focus,
 .form-row select:focus,
 .form-row textarea:focus{
-outline:none;
+outline:2px solid transparent;
 border-color:var(--gold-deep);
 }
 

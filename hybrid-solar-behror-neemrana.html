@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
 <script>document.documentElement.classList.add('nav-pending');</script>
 <title>Hybrid Solar &amp; Battery Backup | Behror Solar</title>
 <meta name="description" content="Tata and custom hybrid solar across Alwar, Khairthal-Tijara and Kotputli-Behror districts, including Neemrana. Compare battery sizing and power-cut backup.">
@@ -10,35 +11,41 @@
 <meta name="author" content="Mahendra Yadav">
 <meta name="format-detection" content="telephone=no">
 <link rel="canonical" href="https://behrorsolar.in/hybrid-solar-behror-neemrana">
+<link rel="alternate" hreflang="en" href="https://behrorsolar.in/hybrid-solar-behror-neemrana">
+<link rel="alternate" hreflang="hi" href="https://behrorsolar.in/hi/hybrid-solar-behror-neemrana">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://behrorsolar.in/hybrid-solar-behror-neemrana">
 <meta property="og:site_name" content="Behror Solar">
 <meta property="og:locale" content="en_IN">
 <meta property="og:title" content="Hybrid Solar &amp; Battery Backup | Behror Solar">
 <meta property="og:description" content="Tata and custom hybrid solar across Alwar, Khairthal-Tijara and Kotputli-Behror districts, including Neemrana. Compare battery sizing and power-cut backup.">
-<meta property="og:image" content="https://behrorsolar.in/images/og-hybrid-solar-projects.webp">
-<meta property="og:image:type" content="image/webp">
+<meta property="og:image" content="https://behrorsolar.in/images/og-hybrid-solar-projects.jpg">
+<meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Hybrid inverter and four Deye battery units at upcoming AR Residency, Tapukara, Bhiwadi">
+<meta property="og:image:alt" content="Hybrid solar inverter and Deye battery backup installed by Behror Solar">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Hybrid Solar &amp; Battery Backup | Behror Solar">
 <meta name="twitter:description" content="Tata and custom hybrid solar across Alwar, Khairthal-Tijara and Kotputli-Behror districts, including Neemrana. Compare battery sizing and power-cut backup.">
-<meta name="twitter:image" content="https://behrorsolar.in/images/og-hybrid-solar-projects.webp">
-<meta name="twitter:image:alt" content="Hybrid inverter and four Deye battery units at upcoming AR Residency, Tapukara, Bhiwadi">
+<meta name="twitter:image" content="https://behrorsolar.in/images/og-hybrid-solar-projects.jpg">
+<meta name="twitter:image:alt" content="Hybrid solar inverter and Deye battery backup installed by Behror Solar">
 <meta name="theme-color" content="#0B1320">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/style.min.css?v=8cb1d2882c47">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Public+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/inter-latin-400-normal.woff2" crossorigin>
+<link rel="stylesheet" href="/style.min.css?v=9d3a26f8b135">
+
+
+
 <link rel="stylesheet" href="/css/hybrid-solar-behror-neemrana.min.css?v=9c98990ef4c1">
-<script src="/site.js?v=d134f29482d2" defer onerror="document.documentElement.classList.remove('nav-pending')"></script>
+<script src="/site.js?v=7a88c99b50a1" defer onerror="document.documentElement.classList.remove('nav-pending')"></script>
 <script src="/hybrid-solar.js?v=cfdf0f77c914" defer></script>
+<link rel="stylesheet" href="/css/shell.min.css?v=8f40c3c99b4d">
+<link rel="stylesheet" href="/css/service.min.css?v=f8f5755ce3a7">
+<script defer src="/backup.js?v=958d4982615a"></script>
 </head>
 <body class="hybrid-page">
 <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -53,7 +60,7 @@
 
 <nav id="main-nav" aria-label="Main navigation">
 <ul>
-<li><a href="/">Home</a></li>
+<li><a href="/commercial-solar">Commercial</a></li>
 <li class="has-submenu">
 <details class="nav-dropdown">
 <summary class="nav-parent">Residential <span aria-hidden="true">&#9662;</span></summary>
@@ -70,7 +77,7 @@
 <ul class="submenu">
 <li><a href="/solar-panels-behror-neemrana">Solar Panels</a></li>
 <li><a href="/solar-battery">Solar Battery</a></li>
-<li><a href="/hybrid-solar-behror-neemrana">Hybrid Solar</a></li>
+<li><a href="/hybrid-solar-behror-neemrana" aria-current="page">Hybrid Solar</a></li>
 
 </ul>
 </details>
@@ -86,62 +93,104 @@
 <span class="nav-toggle-bar"></span>
 </button>
 
-<a href="tel:+919414453454" class="nav-cta" aria-label="Call Behror Solar" title="Call Behror Solar"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.15 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1C10.29 21 3 13.71 3 4.5 3 3.95 3.45 3.5 4 3.5h3.5c.55 0 1 .45 1 1 0 1.24.2 2.45.57 3.57.12.35.03.75-.24 1.02l-2.21 2.2z"></path></svg></a>
+<a class="shell-language" href="/hi/" lang="hi">हिंदी</a>
+<a href="#contact" class="shell-survey">Book a survey</a>
 
-</div>
-<div class="partner-row container">
-<img src="/images/gge-tata-header-logo.png" alt="Authorized Tata Power Solaroof Channel Partner — Global Green Energy" class="partner-row-logo" width="338" height="36">
 </div>
 </header>
-<main id="main-content"><section id="home" class="hero" aria-labelledby="hybrid-page-title"><div class="hero-grid-overlay" aria-hidden="true"></div><div class="container hero-content"><div class="hero-text"><div class="hero-tag"><span class="dot" aria-hidden="true"></span><span>TATA POWER SOLAROOF · HYBRID SOLAR · BEHROR &amp; NEEMRANA</span></div><h1 id="hybrid-page-title">Solar Savings with Battery Backup — Even During Power Cuts</h1><p class="hero-sub">Get the benefits of rooftop solar with the added convenience of battery backup. Tata Power Solaroof Hybrid Systems help reduce grid electricity consumption while keeping selected essential appliances running when the power goes out.</p><p class="hero-sub"><strong>Our featured Tata Power Solaroof configuration</strong> combines 9 Tata DCR solar panels rated at 590–595 W each, a compatible hybrid inverter, and an approximately 5.2 kWh battery bank, depending on the supplied Tata kit.</p><p class="hero-sub">Designed for homes that want both solar generation and dependable backup.</p><div class="hero-buttons"><a class="btn btn-primary" href="https://wa.me/919414453454?text=I%20would%20like%20a%20free%20hybrid%20solar%20quote%20and%20backup%20assessment." target="_blank" rel="noopener noreferrer">Get a Free Hybrid Solar Quote</a><a class="btn btn-whatsapp" href="tel:+919414453454">Give us a call</a></div><div class="hero-features"><span>9 Tata DCR panels · 5.31–5.36 kWp</span><span>Approx. 5.2 kWh battery bank</span><span>Selected essential backup loads</span></div></div><div class="hero-panel hero-offer">
-
-<span class="offer-badge">Central Financial Assistance · Conditional Rajasthan State Benefit</span>
-
-<h2 class="offer-headline">Bring your electricity bill to <span class="offer-zero" aria-describedby="zero-bill-note">₹0*</span></h2>
-
-<div class="offer-subsidy">
-
-<span class="offer-subsidy-amt">Up to ₹95,000*</span>
-
-<span class="offer-subsidy-note">₹78,000 central CFA + ₹17,000 conditional state benefit. The additional ₹17,000 is conditional on eligibility under Rajasthan’s solar-linked 150-units-per-month Nishulk Bijli scheme. ₹95,000 is the maximum combined assistance only where both central and state benefits apply.</span>
-
-</div>
-
-<div class="offer-table"><div class="offer-row"><span class="offer-k">Central CFA</span><span class="offer-v">Up to ₹78,000</span></div><div class="offer-row"><span class="offer-k">Conditional state benefit</span><span class="offer-v">₹17,000</span></div><div class="offer-row"><span class="offer-k">Combined eligible support</span><span class="offer-v">Up to ₹95,000</span></div></div><a href="#contact" class="btn btn-primary offer-cta">Get a Free Hybrid Solar Quote</a>
-
-<p class="offer-fine" id="zero-bill-note">*A ₹0 monthly payable bill is possible with applicable Mukhya Mantri Muft Bijli Yojna benefits. A ₹0 annual payable bill is possible through export settlement with suitable system sizing. Actual results depend on solar generation, consumption and JVVNL import/export settlement; these outcomes are not guaranteed. We confirm subsidy eligibility before quoting.</p>
-
-<a class="offer-proof-link" href="https://wa.me/919414453454?text=Can%20we%20talk%20about%20zero%20bill%3F" target="_blank" rel="noopener noreferrer">Can we talk about a zero bill? ↗</a>
-
-</div></div></section><nav class="hybrid-toc container" aria-label="On this page"><span>On this page</span><a href="#solar-system-comparison">Compare system types</a><a href="#who-needs-hybrid">Is hybrid right for you?</a><a href="#battery-backup">Battery sizing</a><a href="#tata-and-custom">Tata & custom systems</a><a href="#hybrid-projects">Real installations</a><a href="#price-subsidy-finance">Cost & subsidy</a><a href="#contact">Get an assessment</a></nav><section id="solar-system-comparison" class="hybrid-section hybrid-section-sand" aria-labelledby="solar-system-comparison-title">
+<main id="main-content"><section class="service-hero" id="home" aria-labelledby="hybrid-page-title">
+<figure><img srcset="/images/responsive/hybrid-solar-8kw-12-panels-salarpur-bhiwadi-webp-480.webp 480w, /images/responsive/hybrid-solar-8kw-12-panels-salarpur-bhiwadi-webp-820.webp 820w, /images/responsive/hybrid-solar-8kw-12-panels-salarpur-bhiwadi-webp-1200.webp 1200w, /images/hybrid-solar-8kw-12-panels-salarpur-bhiwadi.webp 1265w" sizes="(max-width: 800px) 100vw, 57vw" src="/images/hybrid-solar-8kw-12-panels-salarpur-bhiwadi.webp" width="1265" height="680" alt="Rooftop panels on an elevated structure in Salarpur, Bhiwadi" fetchpriority="high">
+<figcaption><a href="#hybrid-projects">Salarpur, Bhiwadi · See the installation ↗</a></figcaption></figure>
+<div class="container"><div class="service-lead">
+<nav aria-label="Breadcrumb"><a href="/">Home</a> / Hybrid solar</nav>
+<span class="section-eyebrow">Behror · Neemrana · North-Eastern Rajasthan</span>
+<h1 id="hybrid-page-title">Hybrid solar with battery backup</h1>
+<p>If your home inverter keeps the fans and lights on until JVVNL restores supply, you can keep it and choose on-grid solar. Consider hybrid if you need solar to power those appliances during a cut.</p>
+<div class="service-links"><a href="https://wa.me/919414453454?text=I%20would%20like%20a%20free%20hybrid%20solar%20quote%20and%20backup%20assessment." class="btn btn-whatsapp">Get a WhatsApp quote</a>
+<a class="btn btn-primary" href="#contact">Book an assessment</a></div>
+</div></div></section>
+<div class="service-strip hp-track"><div class="container">
+<a href="#tata-and-custom">Hybrid prices ↓</a><a href="#battery-backup">Plan backup ↓</a>
+<a href="/solar-battery">Adding a battery? →</a><a href="tel:+919414453454">Call +91 94144 53454</a>
+</div></div><section id="tata-and-custom" class="hybrid-section service-packages" aria-labelledby="tata-and-custom-title">
+<div class="container"><div class="section-title"><span class="section-eyebrow">Hybrid systems · Residential</span>
+<h2 id="tata-and-custom-title">What does hybrid solar cost?</h2>
+<p>For 5 kW, our Tata on-grid system costs ₹2,85,000 and the Tata hybrid costs ₹5,00,000 before subsidy. The extra ₹2,15,000 pays for the change in the whole system. You can’t use that difference as a battery price.</p></div>
+<div id="hybrid-product-tata"><div class="service-brand hp-track"><img class="hybrid-product-logo" src="/images/tata-power-solaroof-logo.png" alt="Tata Power Solaroof" width="304" height="48" loading="lazy" decoding="async"><h3 id="hybrid-product-tata-title">Tata Power Solaroof</h3></div>
+<div class="service-grid hp-track"><article class="service-offer"><h4>3 kW hybrid</h4>
+<p>6 × 590 Wp DCR panels</p>
+<dl><div><dt>Solar array</dt><dd>3.54 kWp DC</dd></div>
+<div><dt>Hybrid inverter</dt><dd>5 kW</dd></div>
+<div><dt>Battery</dt><dd>5 kWh</dd></div></dl>
+<strong>₹4,20,000</strong><a class="btn btn-primary" data-hybrid-product="Tata Power Solaroof Hybrid — 3 kW" href="#contact">Enquire about 3 kW</a>
+<a class="service-message" href="https://wa.me/919414453454?text=Please%20quote%20for%20Tata%20Power%20Solaroof%20Hybrid%20%E2%80%94%203%20kW">WhatsApp ↗</a></article><article class="service-offer"><h4>5 kW hybrid</h4>
+<p>9 × 590 Wp DCR panels</p>
+<dl><div><dt>Solar array</dt><dd>5.31 kWp DC</dd></div>
+<div><dt>Hybrid inverter</dt><dd>5 kW</dd></div>
+<div><dt>Battery</dt><dd>5 kWh</dd></div></dl>
+<strong>₹5,00,000</strong><a class="btn btn-primary" data-hybrid-product="Tata Power Solaroof Hybrid — 5 kW" href="#contact">Enquire about 5 kW</a>
+<a class="service-message" href="https://wa.me/919414453454?text=Please%20quote%20for%20Tata%20Power%20Solaroof%20Hybrid%20%E2%80%94%205%20kW">WhatsApp ↗</a></article><article class="service-offer"><h4>10 kW hybrid</h4>
+<p>16 × 590 Wp DCR panels</p>
+<dl><div><dt>Solar array</dt><dd>9.44 kWp DC</dd></div>
+<div><dt>Hybrid inverter</dt><dd>10 kW</dd></div>
+<div><dt>Battery</dt><dd>10 kWh</dd></div></dl>
+<strong>₹9,50,000</strong><a class="btn btn-primary" data-hybrid-product="Tata Power Solaroof Hybrid — 10 kW" href="#contact">Enquire about 10 kW</a>
+<a class="service-message" href="https://wa.me/919414453454?text=Please%20quote%20for%20Tata%20Power%20Solaroof%20Hybrid%20%E2%80%94%2010%20kW">WhatsApp ↗</a></article></div>
+<p id="hybrid-product-scroll-note">Standard installation prices before subsidy. Check GST, equipment models, site changes and warranty terms in your written quote. Ask for both the battery’s nominal capacity and the usable energy you can expect at the sockets. Global Green Energy is an authorised Tata Power Solaroof channel partner.</p></div>
+<article class="service-premier hp-track"><div><span class="section-eyebrow">Custom quotation</span><h3>Premier Energies TOPCon</h3>
+<p>Share your bill, essential appliances and typical outage duration. We’ll match the panel count, compatible hybrid inverter and usable battery capacity to your roof and backup needs. This configuration uses no Tata equipment.</p></div>
+<a class="btn btn-primary" href="#contact" data-hybrid-product="Premier Energies — Custom hybrid">Request a Premier quote</a></article>
+<details class="service-other hp-track"><summary>Other configurations · Voltra, Deye and Solis</summary>
+<div class="service-pair"><article class="hybrid-card hybrid-product-card" id="hybrid-product-voltra" aria-labelledby="hybrid-product-voltra-title">
+<header class="hybrid-product-heading"><span class="hybrid-product-badge">COMPACT RESIDENTIAL HYBRID</span><h3 id="hybrid-product-voltra-title">Voltra Residential Hybrid — <span class="hybrid-product-size">3 kW</span></h3><p class="hybrid-product-price">Request a quote</p></header>
+<p class="hybrid-product-description">A smaller hybrid system designed for households that need solar generation and backup for essential appliances without investing in a larger battery bank.</p><h4>System configuration</h4>
+<ul class="hybrid-product-specs"><li>Solar panels: Selected according to the approved custom configuration</li><li>Hybrid inverter: Voltra 3 kW</li><li>Battery storage: 2.5 kWh</li><li>Backup: Selected essential appliances within inverter and battery limits</li><li>Installation and commissioning: Global Green Energy</li></ul>
+<h4>Why choose this system?</h4><p>For customers with smaller backup requirements who want a more budget-conscious hybrid configuration.</p>
+<p class="hybrid-product-note">The quotation will specify panel brand, panel capacity, battery model, warranty terms and complete installation scope.</p>
+<p class="hybrid-product-action"><a href="#contact" class="btn btn-primary" data-hybrid-product="Voltra Residential Hybrid — 3 kW">Enquire About Voltra Hybrid</a></p>
+</article><article class="hybrid-card hybrid-product-card" id="hybrid-product-custom" aria-labelledby="hybrid-product-custom-title">
+<header class="hybrid-product-heading"><span class="hybrid-product-badge">CUSTOM-DESIGNED BATTERY STORAGE</span><h3 id="hybrid-product-custom-title">Custom BESS Hybrid — Deye or Solis</h3><p class="hybrid-product-price">Custom Quote</p></header>
+<p class="hybrid-product-description">A fully customised hybrid solar and battery energy storage solution using Deye or Solis equipment, with independently selected non-Tata solar panels and compatible battery storage.</p><h4>System configuration</h4>
+<ul class="hybrid-product-specs"><li>Solar panels: Non-Tata panels selected for the project</li><li>Hybrid inverter: Deye or Solis</li><li>Battery bank: Sized according to required backup loads and duration</li><li>Solar array capacity: Project-specific</li><li>Electrical integration and protection: Designed for the installation</li><li>Installation and commissioning: Global Green Energy</li></ul>
+<h4>Why choose this system?</h4><p>For homes, shops, offices and other properties needing a tailored combination of solar generation, inverter capability and battery storage.</p>
+<p class="hybrid-product-independent">This is an independently configured system, <strong>not a Tata Power Solaroof installation</strong>.</p>
+<p class="hybrid-product-action"><a href="#contact" class="btn btn-primary" data-hybrid-product="Custom BESS Hybrid — Deye or Solis">Request a Custom BESS Quote</a></p>
+</article></div></details>
+</div></section><nav class="hybrid-toc container hp-track" aria-label="On this page"><span>On this page</span><a href="#solar-system-comparison">Compare system types</a><a href="#who-needs-hybrid">Is hybrid right for you?</a><a href="#battery-backup">Battery sizing</a><a href="#tata-and-custom">Tata &amp; custom systems</a><a href="#hybrid-projects">Real installations</a><a href="#price-subsidy-finance">Cost & subsidy</a><a href="#contact">Get an assessment</a></nav><section id="solar-system-comparison" class="hybrid-section hybrid-section-sand" aria-labelledby="solar-system-comparison-title">
 <div class="container">
 <div class="section-title">
 <span class="section-eyebrow">ON-GRID · HYBRID · OFF-GRID</span>
 <h2 id="solar-system-comparison-title">Three solar systems, three different needs</h2>
 <p>Start with your grid connection and whether you need backup during power cuts.</p>
 </div>
-<div class="hybrid-table-wrap" role="region" aria-labelledby="solar-system-comparison-caption" tabindex="0">
+<div class="hybrid-table-wrap hp-track" role="region" aria-labelledby="solar-system-comparison-caption" tabindex="0">
 <table class="hybrid-table solar-system-overview-table">
 <caption id="solar-system-comparison-caption">On-grid, hybrid and off-grid at a glance</caption>
 <thead><tr><th scope="col">System</th><th scope="col">How it works</th><th scope="col">During a power cut</th><th scope="col">Best fit</th></tr></thead>
 <tbody>
-<tr id="on-grid"><th scope="row">On-grid</th><td>Solar powers your property; eligible surplus goes to the grid through net metering. No battery is needed.</td><td>The solar inverter shuts down for grid safety, even in sunshine.</td><td>A reliable grid connection and bill savings as the main priority.</td></tr>
+<tr id="on-grid"><th scope="row">On-grid</th><td>Solar powers your property; eligible surplus goes to the grid through net metering. No battery is needed.</td><td>The solar inverter shuts down for grid safety, even in sunshine.</td><td>You want a lower bill and already have enough backup or rarely need it.</td></tr>
 <tr id="hybrid"><th scope="row">Hybrid</th><td>Solar, battery and grid work together, combining bill savings with stored backup energy.</td><td>The system isolates from the grid and supplies selected backup circuits within inverter and battery limits.</td><td>A grid-connected home or business that needs backup for essential loads.</td></tr>
 <tr id="off-grid"><th scope="row">Off-grid</th><td>Solar and a battery bank supply the property independently, without a utility-grid connection or grid export.</td><td>Grid outages do not affect it. Available power depends on solar generation and stored battery energy.</td><td>A remote property where a grid connection is unavailable or impractical.</td></tr>
 </tbody>
 </table>
 </div>
 <p class="hybrid-system-scroll-note">On a small screen, scroll the table sideways to compare.</p>
-<div class="hybrid-prose hybrid-prose-wide"><p><strong>The key difference:</strong> on-grid focuses on bill savings, hybrid adds battery backup, and off-grid provides an independent electricity supply. The rest of this page explains hybrid options, battery sizing and our installed projects.</p></div>
+<div class="hybrid-prose hybrid-prose-wide"><p><strong>Already have a home inverter?</strong> During a cut, your separate inverter can still run the appliances connected to it. Standard on-grid panels won’t recharge its battery while the grid is down.</p></div>
 </div>
 </section>
 
-<section id="who-needs-hybrid" class="hybrid-section" aria-labelledby="who-needs-hybrid-title"><div class="container"><div class="section-title"><span class="section-eyebrow">02 · IS HYBRID SOLAR RIGHT FOR YOUR HOME OR BUSINESS?</span><h2 id="who-needs-hybrid-title">Solar that does more than reduce electricity bills</h2></div><div class="hybrid-prose"><p>A conventional on-grid solar system is an effective way to reduce grid electricity consumption. However, when the grid supply fails, a standard grid-tied inverter shuts down for safety—even when the sun is shining.</p>
-<p>A properly designed hybrid solar system adds battery storage and backup capability.</p><p>This makes hybrid solar worth considering when:</p></div><div class="hybrid-use-cases"><article class="hybrid-card"><h3>Your area experiences regular power cuts</h3><p>Whether outages last a few minutes or several hours, the system can keep selected essential circuits powered within the inverter and battery's operating limits.</p></article><article class="hybrid-card"><h3>You already spend money on electricity backup</h3><p>If your property relies on a conventional inverter and battery, a hybrid solar system may integrate solar generation and backup management into a more coordinated arrangement.</p></article><article class="hybrid-card"><h3>You need electricity beyond daylight hours</h3><p>Stored energy can support selected loads during nighttime outages or other periods when solar generation is unavailable.</p></article><article class="hybrid-card"><h3>You operate a shop, office or small commercial property</h3><p>A suitably designed backup system can support selected essential equipment, lighting, connectivity or other critical loads.</p></article><article class="hybrid-card"><h3>You want a system designed for changing requirements</h3><p>Battery capacity, inverter capability and circuit planning can be selected according to the property and equipment compatibility.</p></article></div><div class="hybrid-callout"><h3>When is ordinary on-grid solar enough?</h3><p>If your electricity supply is reliable, your main objective is reducing electricity bills, and you do not need solar-powered backup, an on-grid system may be the simpler and more economical option.</p>
-<p>Hybrid solar is not automatically the best choice for everyone. The right solution depends on your electricity consumption, outage pattern, essential loads and available budget.</p>
-<p><strong>Explore:</strong> <a href="#solar-system-comparison">On-Grid vs Hybrid vs Off-Grid Solar</a></p></div></div></section><section id="how-it-works" class="hybrid-section hybrid-section-dark" aria-labelledby="how-it-works-title"><div class="container"><div class="section-title light"><span class="section-eyebrow">03 · HOW DOES A HYBRID SOLAR SYSTEM WORK?</span><h2 id="how-it-works-title">One system, three operating situations</h2></div><div class="hybrid-prose"><p>A hybrid solar installation coordinates electricity from solar panels, the grid and a battery bank. Actual operating priorities depend on the inverter model, configuration and approved grid connection.</p></div><div class="hybrid-states"><article class="hybrid-state-card"><span class="hybrid-state-number" aria-hidden="true">01</span><div><h3>Situation 1 — Daytime, grid available</h3><p>During daylight, solar panels generate electricity that can supply household or business loads.</p><p>Depending on the system configuration, surplus solar energy can charge the battery. Additional eligible surplus electricity may be exported to the grid under the applicable net-metering or billing arrangement.</p><p class="hybrid-flow"><strong>Solar Panels → Hybrid Inverter → Property Loads</strong></p><p class="hybrid-flow"><strong>Surplus Solar → Battery Charging / Permitted Grid Export</strong></p><p>The battery can also be managed to retain a selected reserve for future power cuts.</p></div></article><article class="hybrid-state-card"><span class="hybrid-state-number" aria-hidden="true">02</span><div><h3>Situation 2 — Daytime, grid power cut</h3><p>A compatible hybrid inverter detects loss of grid supply and isolates the backup system from the utility network.</p><p>Subject to the system design and operating conditions, solar generation can continue supporting the designated backup circuits and battery.</p><p class="hybrid-flow"><strong>Solar Panels + Battery → Hybrid Inverter → Essential Backup Loads</strong></p><p>During an outage, the system must not feed electricity into the disconnected utility grid.</p><p>The available power depends on sunlight, inverter output, battery condition and connected loads. Some appliances may experience a brief interruption during changeover.</p></div></article><article class="hybrid-state-card"><span class="hybrid-state-number" aria-hidden="true">03</span><div><h3>Situation 3 — Nighttime, grid power cut</h3><p>At night, solar panels do not generate meaningful electricity. The hybrid inverter draws stored energy from the battery to supply the selected backup circuits.</p><p class="hybrid-flow"><strong>Battery Bank → Hybrid Inverter → Essential Backup Loads</strong></p><p>Backup duration depends primarily on usable stored energy and the actual electricity consumed by connected appliances.</p></div></article></div><div class="hybrid-callout"><h3>Important: Hybrid backup is not unlimited power</h3>
+<section id="who-needs-hybrid" class="hybrid-section" aria-labelledby="who-needs-hybrid-title"><div class="container"><div class="section-title"><span class="section-eyebrow">IS HYBRID SOLAR RIGHT FOR YOUR HOME OR BUSINESS?</span><h2 id="who-needs-hybrid-title">What happened during your last power cut?</h2></div><div class="hybrid-prose"><p>Note when the power went off, which appliances you used and when the backup stopped. If the battery ran out before the supply came back, how many more hours did you need?</p>
+<p>If the inverter cut out as soon as a pump started, check its starting load against the inverter’s surge rating. Buying more storage alone may leave you with the same problem.</p><p>With the grid available, both systems can use solar power directly. <a href="/jvvnl-net-metering-rajasthan#on-grid-flow">See when your home draws from the grid or sends solar power back</a>.</p></div><div class="hybrid-use-cases"><article class="hybrid-card"><h3>You get several cuts in a day</h3><p>Can the battery recharge before the next cut? With hybrid solar, any daylight generation left after running your appliances can help recharge it, within the system’s charging limits.</p></article><article class="hybrid-card"><h3>Your old battery runs out early</h3><p>If the same fans used to run for longer, have the battery checked. Compare the cost of a compatible replacement with the extra cost of hybrid solar.</p></article><article class="hybrid-card"><h3>Most cuts happen at night</h3><p>After sunset, what matters is how much charge is left when the cut starts. Check what reserve your inverter can hold for outages.</p></article><article class="hybrid-card"><h3>You operate a shop, office or small commercial property</h3><p>List what you need to keep trading, such as the billing computer, router and lights. Check which sockets the backup circuit will supply.</p></article><article class="hybrid-card"><h3>You may add appliances later</h3><p>Check how much extra power the inverter can supply and whether the battery model allows expansion.</p></article></div><div class="hybrid-callout"><h3>When is ordinary on-grid solar enough?</h3><p>If your electricity supply is reliable, your main objective is reducing electricity bills, and you do not need solar-powered backup, an on-grid system may be the simpler and more economical option.</p>
+<p>If you already have enough backup, the extra ₹2,15,000 in our 5 kW comparison may buy you very few extra hours that you actually use.</p>
+<p><strong>Explore:</strong> <a href="#solar-system-comparison">On-Grid vs Hybrid vs Off-Grid Solar</a></p></div></div></section><section id="how-it-works" class="hybrid-section hybrid-section-dark" aria-labelledby="how-it-works-title"><div class="container"><div class="section-title light"><span class="section-eyebrow">HOW DOES A HYBRID SOLAR SYSTEM WORK?</span><h2 id="how-it-works-title">One system, three operating situations</h2></div><div class="hybrid-prose"><p>A hybrid solar installation coordinates electricity from solar panels, the grid and a battery bank. Actual operating priorities depend on the inverter model, configuration and approved grid connection.</p></div><div class="hybrid-states"><article class="hybrid-state-card"><span class="hybrid-state-number" aria-hidden="true">01</span><div><h3>Situation 1 — Daytime, grid available</h3><p>During daylight, solar panels generate electricity that can supply household or business loads.</p><p>Depending on the system configuration, surplus solar energy can charge the battery. Additional eligible surplus electricity may be exported to the grid under the applicable net-metering or billing arrangement.</p><p class="hybrid-flow"><strong>Solar Panels → Hybrid Inverter → Property Loads</strong></p><p class="hybrid-flow"><strong>Surplus Solar → Battery Charging / Permitted Grid Export</strong></p><p>The battery can also be managed to retain a selected reserve for future power cuts.</p></div></article><article class="hybrid-state-card"><span class="hybrid-state-number" aria-hidden="true">02</span><div><h3>Situation 2 — Daytime, grid power cut</h3><p>A compatible hybrid inverter detects loss of grid supply and isolates the backup system from the utility network.</p><p>Subject to the system design and operating conditions, solar generation can continue supporting the designated backup circuits and battery.</p><p class="hybrid-flow"><strong>Solar Panels + Battery → Hybrid Inverter → Essential Backup Loads</strong></p><p>During an outage, the system must not feed electricity into the disconnected utility grid.</p><p>The available power depends on sunlight, inverter output, battery condition and connected loads. Some appliances may experience a brief interruption during changeover.</p></div></article><article class="hybrid-state-card"><span class="hybrid-state-number" aria-hidden="true">03</span><div><h3>Situation 3 — Nighttime, grid power cut</h3><p>At night, solar panels do not generate meaningful electricity. The hybrid inverter draws stored energy from the battery to supply the selected backup circuits.</p><p class="hybrid-flow"><strong>Battery Bank → Hybrid Inverter → Essential Backup Loads</strong></p><p>Backup duration depends primarily on usable stored energy and the actual electricity consumed by connected appliances.</p></div></article></div><div class="hybrid-callout"><h3>Important: Hybrid backup is not unlimited power</h3>
 <p>A 5 kWh battery cannot supply every household appliance indefinitely. High-power equipment such as large air conditioners, heaters, cooking appliances and pumps can considerably increase the load.</p>
-<p>This is why battery sizing and backup-circuit selection matter as much as the solar panel capacity.</p></div></div></section><section id="battery-backup" class="hybrid-section hybrid-section-sand" aria-labelledby="battery-backup-title"><div class="container"><div class="section-title"><span class="section-eyebrow">04 · HOW MUCH BATTERY BACKUP DO YOU ACTUALLY NEED?</span><h2 id="battery-backup-title">Start with your appliances—not the battery price</h2></div><div class="hybrid-columns"><div class="hybrid-prose"><p>Before choosing a battery, identify what must continue working during an electricity outage.</p>
+<p>This is why battery sizing and backup-circuit selection matter as much as the solar panel capacity.</p></div></div></section><section id="battery-backup" class="hybrid-section hybrid-section-sand" aria-labelledby="battery-backup-title"><div class="container"><div class="section-title"><span class="section-eyebrow">HOW MUCH BATTERY BACKUP DO YOU ACTUALLY NEED?</span><h2 id="battery-backup-title">How many hours of backup do you need?</h2></div><div class="service-plan hp-track" hidden>
+<h3>How much energy do your appliances need?</h3>
+<p>Enter the combined average power of the appliances you want to run and the length of the outage.</p>
+<div class="service-fields"><label>Average load (W)<input id="plan-watts" type="number" min="1" step="any" inputmode="decimal" placeholder="500"></label>
+<label>Outage (hours)<input id="plan-hours" type="number" min="0.01" step="any" inputmode="decimal" placeholder="4"></label>
+<output for="plan-watts plan-hours" aria-live="polite">Enter both values</output></div>
+<p>Energy delivered to appliances = watts × hours ÷ 1,000. Battery reserves and conversion losses increase the storage required. Starting surges also affect inverter sizing.</p></div><div class="hybrid-columns"><div class="hybrid-prose"><p>Before choosing a battery, identify what must continue working during an electricity outage.</p>
 <p>For many households, priority loads include:</p>
 <ul><li>Ceiling fans and essential lighting</li><li>Wi-Fi router and phone charging</li><li>Refrigerator, subject to starting-current requirements</li><li>Television or computer</li><li>Selected other appliances within the inverter's supported capacity</li></ul>
 <p>Commercial properties may need backup for lighting, communications, security systems or specific equipment.</p>
@@ -149,54 +198,26 @@
 <p><strong>kW measures power.</strong> It helps describe how much electrical load the system can support at a particular moment.</p>
 <p><strong>kWh measures energy.</strong> It helps describe how much electricity a battery can store and deliver over time.</p>
 <p>For example, a 5 kWh battery stores approximately five units of electrical energy at its stated nominal capacity. The amount available to appliances may be lower because of permitted depth of discharge, conversion losses and operating reserves.</p></div><div class="hybrid-card hybrid-prose"><h3>Illustrative backup calculation</h3>
-<p>The following example assumes <strong>4.5 kWh of usable AC energy</strong> is available to the selected loads. This is an illustration, not a verified usable-capacity specification for the featured Tata battery.</p>
-<div class="hybrid-table-wrap" role="region" aria-label="Battery backup illustration" tabindex="0"><table class="hybrid-table"><caption>Battery backup illustration</caption><thead><tr><th scope="col">Average connected load</th><th scope="col">Illustrative backup duration</th></tr></thead><tbody><tr><th scope="row">300 W</th><td>About 15 hours</td></tr><tr><th scope="row">500 W</th><td>About 9 hours</td></tr><tr><th scope="row">750 W</th><td>About 6 hours</td></tr><tr><th scope="row">1,000 W</th><td>About 4.5 hours</td></tr><tr><th scope="row">1,500 W</th><td>About 3 hours</td></tr></tbody></table></div>
+<p>Suppose your appliances can draw <strong>4.5 kWh after reserves and losses</strong>. At a steady 500 W with no recharging, that gives you 4.5 ÷ 0.5 = 9 hours. We use this example for the table below. The actual Tata battery and settings will determine your runtime.</p>
+<div class="hybrid-table-wrap hp-track" role="region" aria-label="Battery backup illustration" tabindex="0"><table class="hybrid-table"><caption>Battery backup illustration</caption><thead><tr><th scope="col">Average connected load</th><th scope="col">Illustrative backup duration</th></tr></thead><tbody><tr><th scope="row">300 W</th><td>About 15 hours</td></tr><tr><th scope="row">500 W</th><td>About 9 hours</td></tr><tr><th scope="row">750 W</th><td>About 6 hours</td></tr><tr><th scope="row">1,000 W</th><td>About 4.5 hours</td></tr><tr><th scope="row">1,500 W</th><td>About 3 hours</td></tr></tbody></table></div>
 <p>Actual results depend on appliance operation, starting loads, battery condition, inverter efficiency and system settings.</p></div></div><div class="hybrid-prose hybrid-followup"><h3>How we recommend a battery size</h3>
 <p>Global Green Energy's system assessment should establish:</p>
 <ol><li>Which appliances must operate during a power cut</li><li>Their combined running load and starting requirements</li><li>How many hours of backup are desired</li><li>Whether daytime solar charging will be available</li><li>Whether existing equipment can be safely integrated</li><li>The space, ventilation and installation requirements</li></ol>
 <p><strong>A bigger battery is not always the first answer.</strong> Prioritising essential circuits and selecting a suitable inverter can sometimes improve the practical value of a backup system without unnecessarily increasing storage capacity.</p>
-<p><strong>Related guide:</strong> <a href="/solar-battery">Solar Batteries and Backup Systems</a></p></div></div></section><section id="tata-and-custom" class="hybrid-section" aria-labelledby="tata-and-custom-title">
-<div class="container"><div class="section-title"><span class="section-eyebrow">05 · CHOOSE YOUR HYBRID SOLAR SYSTEM</span><h2 id="tata-and-custom-title">Choose Your Hybrid Solar System</h2></div>
-<div class="hybrid-prose hybrid-prose-wide hybrid-product-intro"><h3>Tata Power Solaroof or Custom Hybrid — Find the Right Fit</h3><p>Every property has different electricity consumption, backup requirements and budget. Global Green Energy offers three hybrid solar solutions for customers in Behror, Neemrana, Bhiwadi and surrounding areas.</p><p>From a complete Tata Power Solaroof installation to an affordable residential hybrid system or a larger custom battery-storage solution, the right choice depends on what you need to power and for how long.</p></div>
-<div class="hybrid-product-grid"><article class="hybrid-card hybrid-product-card hybrid-product-card-featured" id="hybrid-product-tata" aria-labelledby="hybrid-product-tata-title">
-<header class="hybrid-product-heading"><span class="hybrid-product-badge">FEATURED TATA SOLAROOF SYSTEM</span><img class="hybrid-product-logo" src="/images/tata-power-solaroof-logo.png" alt="Tata Power Solaroof" width="304" height="48" loading="lazy" decoding="async"><h3 id="hybrid-product-tata-title">Tata Power Solaroof Hybrid — <span class="hybrid-product-size">5 kW</span></h3><p class="hybrid-product-price">₹5,20,000</p></header>
-<p class="hybrid-product-description">A Tata Power Solaroof hybrid package combining rooftop solar generation with battery backup, supplied through Global Green Energy as an authorised Tata Power Solaroof channel partner.</p><h4>System configuration</h4>
-<ul class="hybrid-product-specs"><li>Solar panels: 9 × 590–595 W Tata DCR modules</li><li>Solar array: 5.31–5.36 kWp DC</li><li>Hybrid inverter: Tata-supplied approved kit configuration</li><li>Battery storage: Approximately 5.2 kWh, depending on the supplied Tata kit</li><li>Battery cycle rating: 6,000 cycles</li><li>Battery replacement coverage: 8 years, subject to the applicable written warranty terms</li><li>Installation: Through the authorised Tata Power Solaroof channel-partner process</li></ul>
-<h4>Why choose this system?</h4><p>For customers who prefer Tata Power Solaroof's branded installation process, documented equipment and warranty support, with battery backup for selected essential appliances.</p>
-<p class="hybrid-product-note">Actual inverter and battery models, warranty conditions and included installation scope will be specified in the final quotation.</p>
-<p class="hybrid-product-action"><a href="#contact" class="btn btn-primary" data-hybrid-product="Tata Power Solaroof Hybrid — 5 kW">Enquire About Tata Hybrid</a></p>
-</article>
-<article class="hybrid-card hybrid-product-card" id="hybrid-product-voltra" aria-labelledby="hybrid-product-voltra-title">
-<header class="hybrid-product-heading"><span class="hybrid-product-badge">COMPACT RESIDENTIAL HYBRID</span><h3 id="hybrid-product-voltra-title">Voltra Residential Hybrid — <span class="hybrid-product-size">3 kW</span></h3><p class="hybrid-product-price">₹2,60,000</p></header>
-<p class="hybrid-product-description">A smaller hybrid system designed for households that need solar generation and backup for essential appliances without investing in a larger battery bank.</p><h4>System configuration</h4>
-<ul class="hybrid-product-specs"><li>Solar panels: Selected according to the approved custom configuration</li><li>Hybrid inverter: Voltra 3 kW</li><li>Battery storage: 2.5 kWh</li><li>Backup: Selected essential appliances within inverter and battery limits</li><li>Installation and commissioning: Global Green Energy</li></ul>
-<h4>Why choose this system?</h4><p>For customers with smaller backup requirements who want a more budget-conscious hybrid configuration.</p>
-<p class="hybrid-product-note">The quotation will specify panel brand, panel capacity, battery model, warranty terms and complete installation scope.</p>
-<p class="hybrid-product-action"><a href="#contact" class="btn btn-primary" data-hybrid-product="Voltra Residential Hybrid — 3 kW">Enquire About Voltra Hybrid</a></p>
-</article>
-<article class="hybrid-card hybrid-product-card" id="hybrid-product-custom" aria-labelledby="hybrid-product-custom-title">
-<header class="hybrid-product-heading"><span class="hybrid-product-badge">CUSTOM-DESIGNED BATTERY STORAGE</span><h3 id="hybrid-product-custom-title">Custom BESS Hybrid — Deye or Solis</h3><p class="hybrid-product-price">Custom Quote</p></header>
-<p class="hybrid-product-description">A fully customised hybrid solar and battery energy storage solution using Deye or Solis equipment, with independently selected non-Tata solar panels and compatible battery storage.</p><h4>System configuration</h4>
-<ul class="hybrid-product-specs"><li>Solar panels: Non-Tata panels selected for the project</li><li>Hybrid inverter: Deye or Solis</li><li>Battery bank: Sized according to required backup loads and duration</li><li>Solar array capacity: Project-specific</li><li>Electrical integration and protection: Designed for the installation</li><li>Installation and commissioning: Global Green Energy</li></ul>
-<h4>Why choose this system?</h4><p>For homes, shops, offices and other properties needing a tailored combination of solar generation, inverter capability and battery storage.</p>
-<p class="hybrid-product-independent">This is an independently configured system, <strong>not a Tata Power Solaroof installation</strong>.</p>
-<p class="hybrid-product-action"><a href="#contact" class="btn btn-primary" data-hybrid-product="Custom BESS Hybrid — Deye or Solis">Request a Custom BESS Quote</a></p>
-</article></div>
-<div class="hybrid-product-comparison"><p class="hybrid-product-scroll-note" id="hybrid-product-scroll-note">Swipe or scroll horizontally to compare all three systems.</p>
-<div class="hybrid-table-wrap" role="region" aria-label="Hybrid solar product comparison" tabindex="0"><table class="hybrid-table hybrid-product-table"><caption>Compare Our Hybrid Solar Options</caption><colgroup><col><col><col><col></colgroup><thead><tr><th scope="col">Feature</th><th scope="col">Tata Power Solaroof 5 kW</th><th scope="col">Voltra 3 kW</th><th scope="col">Custom BESS</th></tr></thead><tbody><tr><th scope="row">Price</th><td class="hybrid-product-tata hybrid-product-price-cell"><strong>₹5,20,000</strong></td><td class="hybrid-product-price-cell"><strong>₹2,60,000</strong></td><td class="hybrid-product-price-cell">Custom quote</td></tr>
-<tr><th scope="row">Solar panels</th><td class="hybrid-product-tata">9 × 590–595 W Tata</td><td>Custom configuration</td><td>Non-Tata</td></tr>
-<tr><th scope="row">Solar DC capacity</th><td class="hybrid-product-tata">5.31–5.36 kWp</td><td>To be specified</td><td>As designed</td></tr>
-<tr><th scope="row">Hybrid inverter</th><td class="hybrid-product-tata">Tata-supplied approved model</td><td>3 kW Voltra</td><td>Deye / Solis</td></tr>
-<tr><th scope="row">Battery capacity</th><td class="hybrid-product-tata">Approx. 5.2 kWh</td><td>2.5 kWh</td><td>As required</td></tr>
-<tr><th scope="row">Battery cycle rating</th><td class="hybrid-product-tata">6,000, subject to model documentation</td><td>Per supplied model</td><td>Per supplied model</td></tr>
-<tr><th scope="row">Battery warranty</th><td class="hybrid-product-tata">8-year replacement coverage, subject to terms</td><td>Per supplied model</td><td>Per supplied model</td></tr>
-<tr><th scope="row">Installation route</th><td class="hybrid-product-tata">Authorised Tata Power Solaroof</td><td>Custom — Global Green Energy</td><td>Custom — Global Green Energy</td></tr>
-<tr><th scope="row">Best suited for</th><td class="hybrid-product-tata">Tata-branded installation and backup</td><td>Smaller residential backup</td><td>Tailored or larger backup needs</td></tr>
-</tbody></table></div></div>
-<div class="hybrid-prose hybrid-prose-wide hybrid-product-guide"><h3>Which System Should You Choose?</h3><p><strong>Choose Tata Power Solaroof</strong> if you prefer a complete Tata-branded hybrid offering with an authorised installation process.</p><p><strong>Choose Voltra 3 kW</strong> if you want a smaller, more affordable residential hybrid system with essential-load backup.</p><p><strong>Choose Custom Deye or Solis BESS</strong> if you need a system designed around specific appliances, battery capacity, inverter requirements or property conditions.</p><p><strong>Not sure?</strong> Share your monthly electricity bill and the appliances you want to run during power cuts. We'll help identify a suitable configuration.</p><p class="hybrid-section-action"><a href="#contact" class="btn btn-primary" data-hybrid-product="Not sure — please advise">Get a Free Hybrid Solar Assessment</a></p></div><p class="hybrid-product-terms">Prices shown are the supplied current selling figures. GST inclusion, installation scope, validity and any additional site-specific charges must be confirmed against Global Green Energy's approved quotation. Government subsidy is subject to separate eligibility and approval and must not be treated as an automatic discount on the displayed price.</p></div>
-</section><section id="hybrid-equipment" class="hybrid-section hybrid-section-sand" aria-labelledby="hybrid-equipment-title"><div class="container"><div class="section-title"><span class="section-eyebrow">06 · WHAT EQUIPMENT MAKES A HYBRID SOLAR SYSTEM WORK?</span><h2 id="hybrid-equipment-title">WHAT EQUIPMENT MAKES A HYBRID SOLAR SYSTEM WORK?</h2></div><div class="hybrid-equipment-grid"><article class="hybrid-card hybrid-prose"><h3>Solar panels</h3><p>The panels convert sunlight into DC electricity.</p>
+<p><strong>Related guide:</strong> <a href="/solar-battery">Solar Batteries and Backup Systems</a></p></div>
+<div class="faq-grid">
+<details class="faq-item"><summary class="faq-question"><h3>Should I go on-grid, hybrid or off-grid?</h3><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer"><p>If the grid is reliable and you mainly want a smaller bill, start with on-grid solar. The choice changes when you need power during an outage.</p>
+<div class="tech-table-wrap" role="region" tabindex="0" aria-label="Data for question 3"><table class="tech-table"><thead><tr><th>System</th><th>When it makes sense</th></tr></thead><tbody><tr><td>On-grid</td><td>Your existing backup already lasts through most cuts.</td></tr><tr><td>Hybrid with battery</td><td>You want solar to recharge batteries and support selected loads during cuts.</td></tr><tr><td>Off-grid</td><td>You need to manage nights and cloudy days independently of JVVNL.</td></tr></tbody></table></div></div></details>
+<details class="faq-item"><summary class="faq-question"><h3>Power cuts are frequent here. Should I pay extra for hybrid solar?</h3><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer"><p>It depends on when your backup runs out. If the fans keep running until JVVNL restores supply, keeping the home inverter and adding on-grid solar may be enough.</p>
+<p>If several cuts leave the batteries with too little time to recharge, a hybrid system that can recharge from the panels during an outage is worth considering. Tell us what stopped working during the last long cut and for how long.</p></div></details>
+<details class="faq-item"><summary class="faq-question"><h3>Is a battery worth the extra money?</h3><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer"><p>Our 5 kW Tata hybrid package costs ₹5,00,000 against ₹2,85,000 for on-grid. That ₹2,15,000 difference covers the change in the whole package. If your current backup already lasts, we’d keep it. If outages interrupt work, compare the extra cost with the hours of backup you actually need.</p></div></details>
+<details class="faq-item"><summary class="faq-question"><h3>Why does my on-grid solar shut down during a daytime power cut?</h3><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer"><p>The inverter shuts down when the grid fails so your panels can’t feed electricity into a line that workers may be repairing. Even at noon, a standard on-grid system stops supplying the house.</p>
+<p>Your home inverter can still power the appliances connected to it. If you want solar to keep running selected loads during the cut, ask for a system designed to operate safely with the grid disconnected.</p></div></details>
+<details class="faq-item"><summary class="faq-question"><h3>Can rooftop solar run my borewell or submersible pump?</h3><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer"><p>Yes, if the pump runs on the connection served by your solar system and the supply can handle it. During daylight the panels can cover part of the demand and the grid can supply the rest. A separate agricultural meter needs its own assessment.</p>
+<p>For pumping during cuts, send a photo of the pump nameplate and tell us what else will run at the same time. The motor can draw much more power while starting than while running.</p></div></details></div>
+</div></section><section id="hybrid-equipment" class="hybrid-section hybrid-section-sand" aria-labelledby="hybrid-equipment-title"><div class="container"><div class="section-title"><span class="section-eyebrow">WHAT EQUIPMENT MAKES A HYBRID SOLAR SYSTEM WORK?</span><h2 id="hybrid-equipment-title">Panels, power conversion and storage</h2></div><div class="hybrid-equipment-grid"><article class="hybrid-card hybrid-prose"><h3>Solar panels</h3><p>The panels convert sunlight into DC electricity.</p>
 <p>Panel capacity, roof orientation, shade, module characteristics and installation quality all influence generation.</p>
-<p>Our featured Tata configuration uses nine 590–595 W DCR modules. Other supported configurations may use different capacities or approved equipment.</p></article><article class="hybrid-card hybrid-prose"><h3>Hybrid inverter</h3><p>The hybrid inverter is the central power-management equipment.</p>
+<p>The featured 5 kW package uses 9 × 590 Wp Tata DCR panels, a 5.31 kWp DC array, a 5 kW inverter and 5 kWh of nominal battery storage. Other supported configurations may use different capacities or approved equipment.</p></article><article class="hybrid-card hybrid-prose"><h3>Hybrid inverter</h3><p>The hybrid inverter is the central power-management equipment.</p>
 <p>Depending on its model and design, it coordinates solar generation, battery charging and discharging, utility-grid interaction, monitoring and backup output.</p>
 <p>Deye and Solis are among the inverter options available through our Tata and custom supply routes.</p>
 <p>Important selection criteria include:</p>
@@ -206,13 +227,13 @@
 <p>Structure materials, corrosion protection, wind loading, roof condition and fastening arrangements should be assessed for the actual installation.</p></article><article class="hybrid-card hybrid-prose"><h3>Electrical protection and backup circuits</h3><p>Hybrid installations require suitable isolation, protection, earthing and wiring arrangements.</p>
 <p>Important elements may include DC and AC protection, surge protection, appropriately rated cables, battery protection and properly configured essential-load circuits.</p>
 <p>The exact protection arrangement is project-specific.</p>
-<p><strong>Why this matters:</strong> The cheapest-looking quotation is not necessarily the best complete installation. Customers should compare the full equipment list, protection scope and workmanship—not just panels and inverter capacity.</p></article></div></div></section><section id="hybrid-projects" class="hybrid-section hybrid-section-sand" aria-labelledby="hybrid-projects-title"><div class="container"><div class="section-title"><span class="section-eyebrow">07 · OUR REAL HYBRID SOLAR INSTALLATIONS</span><h2 id="hybrid-projects-title">Installed systems and equipment from Alwar, Behror, Tapukara and Salarpur</h2></div><div class="hybrid-prose"><p>Hybrid solar systems can differ substantially in capacity, inverter choice, storage and application.</p></div><div class="hybrid-projects-grid"><article class="hybrid-project-card hybrid-project-card-sapna" id="hybrid-project-sapna-ngo"><div class="hybrid-project-summary"><span class="hybrid-project-location">DAHIKAR FORT, ALWAR · CSR PROJECT</span><h3>Sapna NGO — Complete Tata hybrid system</h3><dl class="hybrid-project-facts"><div><dt>Solar panels</dt><dd>20 kW</dd></div><div><dt>Hybrid inverter</dt><dd>20 kW</dd></div><div><dt>Battery storage</dt><dd>30 kWh</dd></div><div><dt>System</dt><dd>Complete Tata</dd></div></dl></div><div class="hybrid-project-gallery hybrid-project-gallery-sapna"><figure class="hybrid-project-figure"><a class="hybrid-project-photo" href="/images/sapna-ngo-dahikar-fort-alwar-tata-hybrid-installation.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-size photo: Hybrid inverter, battery units and protection equipment at the complete Tata 20 kW CSR project for Sapna NGO, Dahikar Fort, Alwar"><img src="/images/sapna-ngo-dahikar-fort-alwar-tata-hybrid-installation.webp" srcset="/images/sapna-ngo-dahikar-fort-alwar-tata-hybrid-installation-640.webp 640w, /images/sapna-ngo-dahikar-fort-alwar-tata-hybrid-installation.webp 1280w" sizes="(max-width: 560px) 88vw, (max-width: 900px) 54vw, 690px" alt="Hybrid inverter, battery units and protection equipment at the complete Tata 20 kW CSR project for Sapna NGO, Dahikar Fort, Alwar" width="1280" height="598" loading="lazy" decoding="async"></a><figcaption>20 kW inverter and electrical equipment at Sapna NGO’s complete Tata hybrid installation.</figcaption></figure><figure class="hybrid-project-figure"><a class="hybrid-project-photo" href="/images/sapna-ngo-dahikar-fort-alwar-tata-battery-bank.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-size photo: Tata Power Solar branded battery modules at Sapna NGO’s CSR project, Dahikar Fort, Alwar, with 30 kWh total project storage"><img src="/images/sapna-ngo-dahikar-fort-alwar-tata-battery-bank.webp" srcset="/images/sapna-ngo-dahikar-fort-alwar-tata-battery-bank-640.webp 640w, /images/sapna-ngo-dahikar-fort-alwar-tata-battery-bank.webp 1076w" sizes="(max-width: 560px) 88vw, (max-width: 900px) 34vw, 440px" alt="Tata Power Solar branded battery modules at Sapna NGO’s CSR project, Dahikar Fort, Alwar, with 30 kWh total project storage" width="1076" height="1440" loading="lazy" decoding="async"></a><figcaption>Tata-branded battery modules; the project has 30 kWh of battery storage.</figcaption></figure></div><details class="hybrid-project-more"><summary>View the inverter display</summary><div class="hybrid-project-display"><figure class="hybrid-project-figure"><a class="hybrid-project-photo" href="/images/sapna-ngo-dahikar-fort-alwar-tata-inverter-display.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-size photo: Tata Power Solar co-branded hybrid inverter display showing the solar, battery, load and grid interface at Sapna NGO, Alwar"><img src="/images/sapna-ngo-dahikar-fort-alwar-tata-inverter-display.webp" srcset="/images/sapna-ngo-dahikar-fort-alwar-tata-inverter-display-640.webp 640w, /images/sapna-ngo-dahikar-fort-alwar-tata-inverter-display.webp 850w" sizes="(max-width: 560px) 88vw, 540px" alt="Tata Power Solar co-branded hybrid inverter display showing the solar, battery, load and grid interface at Sapna NGO, Alwar" width="850" height="735" loading="lazy" decoding="async"></a><figcaption>Inverter display showing the solar, battery, load and grid interface at the same project.</figcaption></figure></div></details></article><article class="hybrid-project-card" id="hybrid-project-chandrasekhar">
+<p><strong>Why this matters:</strong> The cheapest-looking quotation is not necessarily the best complete installation. Customers should compare the full equipment list, protection scope and workmanship—not just panels and inverter capacity.</p></article></div></div></section><section id="hybrid-projects" class="hybrid-section hybrid-section-sand" aria-labelledby="hybrid-projects-title"><div class="container"><div class="section-title"><span class="section-eyebrow">OUR REAL HYBRID SOLAR INSTALLATIONS</span><h2 id="hybrid-projects-title">Installed systems and equipment from Alwar, Behror, Tapukara and Salarpur</h2></div><div class="hybrid-prose"><p>Hybrid solar systems can differ substantially in capacity, inverter choice, storage and application.</p></div><div class="hybrid-projects-grid"><article class="hybrid-project-card hybrid-project-card-sapna" id="hybrid-project-sapna-ngo"><div class="hybrid-project-summary"><span class="hybrid-project-location">DAHIKAR FORT, ALWAR · CSR PROJECT</span><h3>Sapna NGO — Complete Tata hybrid system</h3><dl class="hybrid-project-facts hp-track"><div><dt>Solar panels</dt><dd>20 kW</dd></div><div><dt>Hybrid inverter</dt><dd>20 kW</dd></div><div><dt>Battery storage</dt><dd>30 kWh</dd></div><div><dt>System</dt><dd>Complete Tata</dd></div></dl></div><div class="hybrid-project-gallery hybrid-project-gallery-sapna"><figure class="hybrid-project-figure"><a class="hybrid-project-photo" href="/images/sapna-ngo-dahikar-fort-alwar-tata-hybrid-installation.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-size photo: Hybrid inverter, battery units and protection equipment at the complete Tata 20 kW CSR project for Sapna NGO, Dahikar Fort, Alwar"><img srcset="/images/responsive/sapna-ngo-dahikar-fort-alwar-tata-hybrid-installation-webp-480.webp 480w, /images/responsive/sapna-ngo-dahikar-fort-alwar-tata-hybrid-installation-webp-820.webp 820w, /images/responsive/sapna-ngo-dahikar-fort-alwar-tata-hybrid-installation-webp-1200.webp 1200w, /images/sapna-ngo-dahikar-fort-alwar-tata-hybrid-installation.webp 1280w" sizes="auto, (max-width: 560px) 88vw, (max-width: 900px) 54vw, 690px" src="/images/sapna-ngo-dahikar-fort-alwar-tata-hybrid-installation.webp" alt="Hybrid inverter, battery units and protection equipment at the complete Tata 20 kW CSR project for Sapna NGO, Dahikar Fort, Alwar" width="1280" height="598" loading="lazy" decoding="async"></a><figcaption>20 kW inverter and electrical equipment at Sapna NGO’s complete Tata hybrid installation.</figcaption></figure><figure class="hybrid-project-figure"><a class="hybrid-project-photo" href="/images/sapna-ngo-dahikar-fort-alwar-tata-battery-bank.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-size photo: Tata Power Solar branded battery modules at Sapna NGO’s CSR project, Dahikar Fort, Alwar, with 30 kWh total project storage"><img srcset="/images/responsive/sapna-ngo-dahikar-fort-alwar-tata-battery-bank-webp-480.webp 480w, /images/responsive/sapna-ngo-dahikar-fort-alwar-tata-battery-bank-webp-820.webp 820w, /images/sapna-ngo-dahikar-fort-alwar-tata-battery-bank.webp 1076w" sizes="auto, (max-width: 560px) 88vw, (max-width: 900px) 34vw, 440px" src="/images/sapna-ngo-dahikar-fort-alwar-tata-battery-bank.webp" alt="Tata Power Solar branded battery modules at Sapna NGO’s CSR project, Dahikar Fort, Alwar, with 30 kWh total project storage" width="1076" height="1440" loading="lazy" decoding="async"></a><figcaption>Tata-branded battery modules; the project has 30 kWh of battery storage.</figcaption></figure></div><details class="hybrid-project-more hp-track"><summary>View the inverter display</summary><div class="hybrid-project-display"><figure class="hybrid-project-figure"><a class="hybrid-project-photo" href="/images/sapna-ngo-dahikar-fort-alwar-tata-inverter-display.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-size photo: Tata Power Solar co-branded hybrid inverter display showing the solar, battery, load and grid interface at Sapna NGO, Alwar"><img src="/images/sapna-ngo-dahikar-fort-alwar-tata-inverter-display.webp" srcset="/images/sapna-ngo-dahikar-fort-alwar-tata-inverter-display-640.webp 640w, /images/sapna-ngo-dahikar-fort-alwar-tata-inverter-display.webp 850w" sizes="(max-width: 560px) 88vw, 540px" alt="Tata Power Solar co-branded hybrid inverter display showing the solar, battery, load and grid interface at Sapna NGO, Alwar" width="850" height="735" loading="lazy" decoding="async"></a><figcaption>Inverter display showing the solar, battery, load and grid interface at the same project.</figcaption></figure></div></details></article><article class="hybrid-project-card" id="hybrid-project-chandrasekhar">
 <span id="hybrid-project-tijara"></span>
 <div class="hybrid-project-summary">
 <span class="hybrid-project-location">TAPUKARA, BHIWADI</span>
 <h3>15 kW hybrid system</h3>
 <p>A 15 kW hybrid system with an 8 kW Deye inverter and a 15 kWh Deye battery bank.</p>
-<dl class="hybrid-project-facts">
+<dl class="hybrid-project-facts hp-track">
 <div><dt>Hybrid system</dt><dd>15 kW</dd></div>
 <div><dt>Inverter</dt><dd>Deye · 8 kW</dd></div>
 <div><dt>Battery storage</dt><dd>Deye · 15 kWh</dd></div>
@@ -227,7 +248,7 @@
 </figure>
 <figure class="hybrid-project-figure">
 <a class="hybrid-project-photo" href="/images/hybrid-solar-15kw-tapukara-bhiwadi-deye-battery-bank.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-size photo: Three Deye battery units providing 15 kWh storage at the hybrid project in Tapukara, Bhiwadi">
-<img src="/images/hybrid-solar-15kw-tapukara-bhiwadi-deye-battery-bank.webp" srcset="/images/hybrid-solar-15kw-tapukara-bhiwadi-deye-battery-bank-640.webp 640w, /images/hybrid-solar-15kw-tapukara-bhiwadi-deye-battery-bank.webp 722w" sizes="(max-width: 560px) 44vw, (max-width: 900px) 42vw, 270px" alt="Three Deye battery units providing 15 kWh storage at the hybrid project in Tapukara, Bhiwadi" width="722" height="1140" loading="lazy" decoding="async">
+<img srcset="/images/responsive/hybrid-solar-15kw-tapukara-bhiwadi-deye-battery-bank-webp-480.webp 480w, /images/responsive/hybrid-solar-15kw-tapukara-bhiwadi-deye-battery-bank-webp-722.webp 722w" sizes="auto, (max-width: 560px) 44vw, (max-width: 900px) 42vw, 270px" src="/images/hybrid-solar-15kw-tapukara-bhiwadi-deye-battery-bank.webp" alt="Three Deye battery units providing 15 kWh storage at the hybrid project in Tapukara, Bhiwadi" width="722" height="1140" loading="lazy" decoding="async">
 </a>
 <figcaption>Three Deye battery units with 15 kWh total storage.</figcaption>
 </figure>
@@ -237,7 +258,7 @@
 <span class="hybrid-project-location">TAPUKARA, BHIWADI</span>
 <h3>20 kW at upcoming AR Residency</h3>
 <p>This documented installation shows a hybrid inverter and a four-unit Deye battery arrangement, with separate photographs of electrical protection and cabling.</p>
-<dl class="hybrid-project-facts">
+<dl class="hybrid-project-facts hp-track">
 <div><dt>System</dt><dd>20 kW</dd></div><div><dt>Inverter</dt><dd>Hybrid inverter</dd></div>
 <div><dt>Battery bank</dt><dd>4 Deye units</dd></div>
 </dl>
@@ -245,13 +266,13 @@
 <div class="hybrid-project-gallery">
 <figure class="hybrid-project-figure">
 <a class="hybrid-project-photo" href="/images/hybrid-solar-ar-residency-tapukra.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-size photo: Hybrid inverter and four Deye battery units at upcoming AR Residency in Tapukara, Bhiwadi">
-<img src="/images/hybrid-solar-ar-residency-tapukra.webp" srcset="/images/hybrid-solar-ar-residency-tapukra-640.webp 640w, /images/hybrid-solar-ar-residency-tapukra.webp 1260w" sizes="(max-width: 560px) 44vw, (max-width: 900px) 42vw, 270px" alt="Hybrid inverter and four Deye battery units at upcoming AR Residency in Tapukara, Bhiwadi" width="1260" height="900" loading="lazy" decoding="async">
+<img srcset="/images/responsive/hybrid-solar-ar-residency-tapukra-webp-480.webp 480w, /images/responsive/hybrid-solar-ar-residency-tapukra-webp-820.webp 820w, /images/responsive/hybrid-solar-ar-residency-tapukra-webp-1200.webp 1200w, /images/hybrid-solar-ar-residency-tapukra.webp 1260w" sizes="auto, (max-width: 560px) 44vw, (max-width: 900px) 42vw, 270px" src="/images/hybrid-solar-ar-residency-tapukra.webp" alt="Hybrid inverter and four Deye battery units at upcoming AR Residency in Tapukara, Bhiwadi" width="1260" height="900" loading="lazy" decoding="async">
 </a>
 <figcaption>Hybrid inverter and four-unit Deye battery bank.</figcaption>
 </figure>
 <figure class="hybrid-project-figure">
 <a class="hybrid-project-photo" href="/images/hybrid-solar-ar-residency-tapukra-protection.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-size photo: Electrical protection equipment and cabling at upcoming AR Residency in Tapukara, Bhiwadi">
-<img src="/images/hybrid-solar-ar-residency-tapukra-protection.webp" srcset="/images/hybrid-solar-ar-residency-tapukra-protection-640.webp 640w, /images/hybrid-solar-ar-residency-tapukra-protection.webp 722w" sizes="(max-width: 560px) 44vw, (max-width: 900px) 42vw, 270px" alt="Electrical protection equipment and cabling at upcoming AR Residency in Tapukara, Bhiwadi" width="722" height="1440" loading="lazy" decoding="async">
+<img srcset="/images/responsive/hybrid-solar-ar-residency-tapukra-protection-webp-480.webp 480w, /images/responsive/hybrid-solar-ar-residency-tapukra-protection-webp-722.webp 722w" sizes="auto, (max-width: 560px) 44vw, (max-width: 900px) 42vw, 270px" src="/images/hybrid-solar-ar-residency-tapukra-protection.webp" alt="Electrical protection equipment and cabling at upcoming AR Residency in Tapukara, Bhiwadi" width="722" height="1440" loading="lazy" decoding="async">
 </a>
 <figcaption>Protection equipment and cabling at the same project.</figcaption>
 </figure>
@@ -261,7 +282,7 @@
 <span class="hybrid-project-location">SALARPUR, BHIWADI</span>
 <h3>8 kW panels with battery backup</h3>
 <p>A 12-panel, 8 kW solar setup paired with a 5 kW inverter and 5 kWh battery.</p>
-<dl class="hybrid-project-facts">
+<dl class="hybrid-project-facts hp-track">
 <div><dt>Solar panels</dt><dd>8 kW · 12 panels</dd></div>
 <div><dt>Inverter</dt><dd>5 kW</dd></div>
 <div><dt>Battery storage</dt><dd>5 kWh</dd></div>
@@ -270,7 +291,7 @@
 <div class="hybrid-project-gallery">
 <figure class="hybrid-project-figure">
 <a class="hybrid-project-photo" href="/images/hybrid-solar-8kw-12-panels-salarpur-bhiwadi.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-size photo: Rooftop mounting structure and panels for the 8 kW, 12-panel solar setup at Salarpur, Bhiwadi">
-<img src="/images/hybrid-solar-8kw-12-panels-salarpur-bhiwadi.webp" srcset="/images/hybrid-solar-8kw-12-panels-salarpur-bhiwadi-640.webp 640w, /images/hybrid-solar-8kw-12-panels-salarpur-bhiwadi.webp 1265w" sizes="(max-width: 560px) 88vw, (max-width: 900px) 42vw, 570px" alt="Rooftop mounting structure and panels for the 8 kW, 12-panel solar setup at Salarpur, Bhiwadi" width="1265" height="680" loading="lazy" decoding="async">
+<img srcset="/images/responsive/hybrid-solar-8kw-12-panels-salarpur-bhiwadi-webp-480.webp 480w, /images/responsive/hybrid-solar-8kw-12-panels-salarpur-bhiwadi-webp-820.webp 820w, /images/responsive/hybrid-solar-8kw-12-panels-salarpur-bhiwadi-webp-1200.webp 1200w, /images/hybrid-solar-8kw-12-panels-salarpur-bhiwadi.webp 1265w" sizes="auto, (max-width: 560px) 88vw, (max-width: 900px) 42vw, 570px" src="/images/hybrid-solar-8kw-12-panels-salarpur-bhiwadi.webp" alt="Rooftop mounting structure and panels for the 8 kW, 12-panel solar setup at Salarpur, Bhiwadi" width="1265" height="680" loading="lazy" decoding="async">
 </a>
 <figcaption>8 kW rooftop solar setup with 12 panels at Salarpur, Bhiwadi.</figcaption>
 </figure>
@@ -283,7 +304,7 @@
 </div>
 </article></div><article class="hybrid-local-project" id="hybrid-project-jatgaonra"><h3>Residential hybrid solar — Jatgaonra, Behror Rural</h3><p>Documented installation: 3 kW residential hybrid solar system.</p><div class="result-feature">
 <div class="result-feature-photo">
-<a href="/images/neemrana-uttam-install.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-size photo: 3 kW residential hybrid solar installation in Jatgaonra, Behror Rural"><img src="/images/neemrana-uttam-install.webp" alt="3 kW hybrid solar system with battery backup on the rooftop at Uttam Singh's home in Jatgaonra, Behror Rural, Rajasthan" loading="lazy" decoding="async" width="720" height="900">
+<a href="/images/neemrana-uttam-install.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-size photo: 3 kW residential hybrid solar installation in Jatgaonra, Behror Rural"><img srcset="/images/responsive/neemrana-uttam-install-webp-480.webp 480w, /images/responsive/neemrana-uttam-install-webp-720.webp 720w" sizes="auto, (max-width: 760px) 100vw, (max-width: 1260px) 55vw, 700px" src="/images/neemrana-uttam-install.webp" alt="3 kW hybrid solar system with battery backup on the rooftop at Uttam Singh's home in Jatgaonra, Behror Rural, Rajasthan" loading="lazy" decoding="async" width="720" height="900">
 </a></div>
 <div class="result-feature-body">
 <span class="result-tag">Residential Hybrid — Jatgaonra, Behror Rural</span>
@@ -294,7 +315,7 @@
 </div>
 <span class="result-metric">Uttam Singh  ·  3 kW Hybrid System · Reliable power-cut backup</span>
 </div>
-</div></article><details class="hybrid-project-more">
+</div></article><details class="hybrid-project-more hp-track">
 <summary>More hybrid project photographs from Tapukara, Bhiwadi</summary>
 <article class="hybrid-project-card" id="hybrid-project-tapukra">
 <div class="hybrid-project-summary">
@@ -311,7 +332,7 @@
 </figure>
 <figure class="hybrid-project-figure">
 <a class="hybrid-project-photo" href="/images/hybrid-solar-tapukra-dc-protection.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-size photo: DC protection equipment at the hybrid solar project in Tapukara, Bhiwadi">
-<img src="/images/hybrid-solar-tapukra-dc-protection.webp" srcset="/images/hybrid-solar-tapukra-dc-protection-640.webp 640w, /images/hybrid-solar-tapukra-dc-protection.webp 1175w" sizes="(max-width: 560px) 44vw, (max-width: 900px) 42vw, 270px" alt="DC protection equipment at the hybrid solar project in Tapukara, Bhiwadi" width="1175" height="835" loading="lazy" decoding="async">
+<img srcset="/images/responsive/hybrid-solar-tapukra-dc-protection-webp-480.webp 480w, /images/responsive/hybrid-solar-tapukra-dc-protection-webp-820.webp 820w, /images/responsive/hybrid-solar-tapukra-dc-protection-webp-1175.webp 1175w" sizes="auto, (max-width: 560px) 44vw, (max-width: 900px) 42vw, 270px" src="/images/hybrid-solar-tapukra-dc-protection.webp" alt="DC protection equipment at the hybrid solar project in Tapukara, Bhiwadi" width="1175" height="835" loading="lazy" decoding="async">
 </a>
 <figcaption>DC protection equipment at the same project.</figcaption>
 </figure>
@@ -323,13 +344,15 @@
 <ul class="hybrid-area-list" aria-label="Hybrid solar service areas">
 <li>Behror</li><li>Neemrana</li><li>Tijara</li><li>Tapukara</li><li>Bhiwadi</li><li>Salarpur (Bhiwadi)</li>
 <li>Alwar</li><li>Kotputli</li></ul>
-</div></div></section><section id="hybrid-vs-on-grid" class="hybrid-section" aria-labelledby="hybrid-vs-on-grid-title"><div class="container"><div class="section-title"><span class="section-eyebrow">08 · HYBRID SOLAR VS STANDARD ON-GRID SOLAR</span><h2 id="hybrid-vs-on-grid-title">Which system should you choose?</h2></div><div class="hybrid-prose hybrid-prose-wide"><div class="hybrid-table-wrap" role="region" aria-label="Hybrid and on-grid system comparison" tabindex="0"><table class="hybrid-table"><caption>Hybrid and on-grid system comparison</caption><thead><tr><th scope="col">Feature</th><th scope="col">Standard on-grid solar</th><th scope="col">Hybrid solar with battery</th></tr></thead><tbody><tr><th scope="row">Reduces grid electricity consumption</th><td>Yes</td><td>Yes</td></tr><tr><th scope="row">Uses rooftop solar panels</th><td>Yes</td><td>Yes</td></tr><tr><th scope="row">Normal grid-connected operation</th><td>Yes</td><td>Yes, subject to configuration</td></tr><tr><th scope="row">Supplies power during a grid outage</th><td>Normally no</td><td>Yes, to supported backup circuits when conditions permit</td></tr><tr><th scope="row">Battery required</th><td>No</td><td>Yes, for the battery-backed system described here</td></tr><tr><th scope="row">Nighttime backup</th><td>No</td><td>Yes, within stored energy and inverter limits</td></tr><tr><th scope="row">Initial equipment cost</th><td>Generally lower</td><td>Generally higher</td></tr><tr><th scope="row">Installation planning</th><td>Grid connection and solar design</td><td>Solar, storage, grid connection and backup design</td></tr></tbody></table></div>
+</div></div></section><section id="hybrid-vs-on-grid" class="hybrid-section" aria-labelledby="hybrid-vs-on-grid-title"><div class="container"><div class="section-title"><span class="section-eyebrow">HYBRID SOLAR VS STANDARD ON-GRID SOLAR</span><h2 id="hybrid-vs-on-grid-title">Which system should you choose?</h2></div><div class="hybrid-prose hybrid-prose-wide"><div class="hybrid-table-wrap hp-track" role="region" aria-label="Hybrid and on-grid system comparison" tabindex="0"><table class="hybrid-table"><caption>Hybrid and on-grid system comparison</caption><thead><tr><th scope="col">Feature</th><th scope="col">Standard on-grid solar</th><th scope="col">Hybrid solar with battery</th></tr></thead><tbody><tr><th scope="row">Reduces grid electricity consumption</th><td>Yes</td><td>Yes</td></tr><tr><th scope="row">Uses rooftop solar panels</th><td>Yes</td><td>Yes</td></tr><tr><th scope="row">Normal grid-connected operation</th><td>Yes</td><td>Yes, subject to configuration</td></tr><tr><th scope="row">Supplies power during a grid outage</th><td>Normally no</td><td>Yes, to supported backup circuits when conditions permit</td></tr><tr><th scope="row">Battery required</th><td>No</td><td>Yes, for the battery-backed system described here</td></tr><tr><th scope="row">Nighttime backup</th><td>No</td><td>Yes, within stored energy and inverter limits</td></tr><tr><th scope="row">Initial equipment cost</th><td>Generally lower</td><td>Generally higher</td></tr><tr><th scope="row">Installation planning</th><td>Grid connection and solar design</td><td>Solar, storage, grid connection and backup design</td></tr></tbody></table></div>
 <h3>Choose on-grid solar when…</h3>
-<p>Your main objective is reducing electricity purchases, grid supply is reasonably reliable and there is no significant need for stored backup energy.</p>
+<p>Choose on-grid if you mainly want a lower bill and your present backup covers the cuts you get.</p>
 <h3>Consider hybrid solar when…</h3>
-<p>Power cuts are a practical problem, you want to keep important loads running during outages, and you are willing to invest in suitable inverter and battery equipment.</p>
+<p>Consider hybrid if you want to use solar during daytime cuts or recharge between outages. For night cuts, compare the cost of improving your existing backup first.</p>
 <p>Hybrid solar should be selected for the value of both generation and backup—not on the assumption that it will always generate greater financial savings than an on-grid alternative.</p>
-<p><strong>Compare the three system types:</strong> <a href="#solar-system-comparison">On-Grid vs Hybrid vs Off-Grid Solar</a></p></div></div></section><section id="price-subsidy-finance" class="hybrid-section hybrid-section-sand" aria-labelledby="price-subsidy-finance-title"><div class="container"><div class="section-title"><span class="section-eyebrow">09 · HYBRID SOLAR PRICE, SUBSIDY &amp; FINANCING</span><h2 id="price-subsidy-finance-title">What determines the price of a hybrid solar system?</h2></div><div class="hybrid-prose hybrid-prose-wide"><p>The final price depends on the complete configuration, including:</p>
+<p><strong>Compare the three system types:</strong> <a href="#solar-system-comparison">On-Grid vs Hybrid vs Off-Grid Solar</a></p></div></div></section><section id="price-subsidy-finance" class="hybrid-section hybrid-section-sand" aria-labelledby="price-subsidy-finance-title"><div class="container"><div class="section-title"><span class="section-eyebrow">HYBRID SOLAR PRICE, SUBSIDY &amp; FINANCING</span><h2 id="price-subsidy-finance-title">What determines the price of a hybrid solar system?</h2></div><aside class="service-note hp-track" id="zero-bill-note"><h3>What can the subsidy cover?</h3>
+<p>Check eligibility for the grid-connected solar installation separately. Do not assume the battery is subsidised. A ₹0 payable bill depends on consumption, generation, scheme eligibility and JVVNL settlement.</p>
+<a href="/pm-surya-ghar">Check PM Surya Ghar eligibility →</a> · <a href="https://wa.me/919414453454?text=Can%20we%20talk%20about%20zero%20bill%3F">Discuss your bill on WhatsApp ↗</a></aside><div class="hybrid-prose hybrid-prose-wide"><p>The final price depends on the complete configuration, including:</p>
 <ul><li>Number, model and capacity of solar panels</li><li>Hybrid inverter brand, model and output rating</li><li>Battery chemistry, capacity and manufacturer</li><li>Compatible control and monitoring equipment</li><li>Structure and roof installation requirements</li><li>AC/DC protection, cabling and earthing</li><li>Backup circuit arrangements and electrical modifications</li><li>Commissioning, documentation and after-sales scope</li></ul>
 <p>A 5 kWh battery configuration cannot be compared fairly with a much larger battery bank simply by looking at the solar panel capacity.</p>
 <h3>PM Surya Ghar subsidy</h3>
@@ -345,9 +368,9 @@
 <p>Financing may be available for eligible customers and equipment configurations, subject to current lender products and approval.</p>
 <p>Specific lenders, interest rates, EMI amounts and financing eligibility should be confirmed at quotation stage.</p>
 <h3>Request a complete quotation</h3>
-<p>We recommend comparing the total installed scope—not simply a headline system price.</p>
-<p>Your quotation should identify the proposed equipment models, battery capacity, technical scope, installation work, warranties and applicable payment terms.</p>
-<p class="hybrid-section-action"><a class="btn btn-primary" href="https://wa.me/919414453454?text=I%20would%20like%20a%20free%20hybrid%20solar%20quote%20and%20backup%20assessment." target="_blank" rel="noopener noreferrer">Request a Hybrid Solar Quotation</a></p></div></div></section><section id="installation-support" class="hybrid-section" aria-labelledby="installation-support-title"><div class="container"><div class="section-title"><span class="section-eyebrow">10 · INSTALLATION, COMMISSIONING &amp; AFTER-SALES SUPPORT</span><h2 id="installation-support-title">From first assessment to system handover</h2></div><ol class="hybrid-installation-steps"><li class="hybrid-card hybrid-prose"><h3>Step 1 — Understand your electricity and backup requirements</h3><p>We review electricity consumption, outage frequency, critical appliances and desired backup duration.</p></li><li class="hybrid-card hybrid-prose"><h3>Step 2 — Assess the property</h3><p>We consider roof conditions, available installation area, shade, electrical infrastructure and equipment placement.</p></li><li class="hybrid-card hybrid-prose"><h3>Step 3 — Recommend the configuration</h3><p>We identify a suitable solar array, compatible inverter, battery bank and backup-circuit arrangement.</p>
+<p>Give both installers the same list of appliances and hours of use.</p>
+<p>Compare the battery model, usable kWh, continuous and surge power, circuits included, installation work, warranties and payment terms. Check whether either quote assumes sunshine during a cut.</p>
+<p class="hybrid-section-action"><a class="btn btn-primary" href="https://wa.me/919414453454?text=I%20would%20like%20a%20free%20hybrid%20solar%20quote%20and%20backup%20assessment." target="_blank" rel="noopener noreferrer">Request a Hybrid Solar Quotation</a></p></div></div></section><section id="installation-support" class="hybrid-section" aria-labelledby="installation-support-title"><div class="container"><div class="section-title"><span class="section-eyebrow">INSTALLATION, COMMISSIONING &amp; AFTER-SALES SUPPORT</span><h2 id="installation-support-title">From first assessment to system handover</h2></div><ol class="hybrid-installation-steps"><li class="hybrid-card hybrid-prose"><h3>Step 1 — Understand your electricity and backup requirements</h3><p>We review electricity consumption, outage frequency, critical appliances and desired backup duration.</p></li><li class="hybrid-card hybrid-prose"><h3>Step 2 — Assess the property</h3><p>We consider roof conditions, available installation area, shade, electrical infrastructure and equipment placement.</p></li><li class="hybrid-card hybrid-prose"><h3>Step 3 — Recommend the configuration</h3><p>We identify a suitable solar array, compatible inverter, battery bank and backup-circuit arrangement.</p>
 <p>The proposal distinguishes Tata Power Solaroof kit-based systems from independently configured alternatives.</p></li><li class="hybrid-card hybrid-prose"><h3>Step 4 — Confirm installation scope and documentation</h3><p>The quotation identifies the proposed equipment and the agreed installation scope. Applicable subsidy and DISCOM requirements are assessed separately.</p></li><li class="hybrid-card hybrid-prose"><h3>Step 5 — Install and commission</h3><p>Installation includes mounting, electrical integration, protection arrangements and testing appropriate to the selected equipment and project.</p></li><li class="hybrid-card hybrid-prose"><h3>Step 6 — Explain system operation</h3><p>The handover should explain monitoring, grid and battery operation, backup-load limitations, basic care and whom to contact for support.</p></li></ol><div class="hybrid-prose hybrid-followup"><h3>Tata Power Solaroof warranty and registration</h3>
 <p>For authorised Tata Power Solaroof installations, the applicable warranty process is handled through the authorised channel-partner and Tata system.</p>
 <p>Customers should retain their quotation, invoice, equipment details and warranty certificate when issued.</p>
@@ -355,13 +378,14 @@
 <p><strong>Read:</strong> <a href="/tata-power-solaroof-warranty">Tata Power Solaroof Warranty Guide — Registration, Verification &amp; Claims</a></p>
 <h3>Support for custom systems</h3>
 <p>For independently supplied Deye or Solis configurations, the quotation should specify the applicable manufacturer and installer warranty responsibilities.</p>
-<p>The same model of inverter may have different support documentation depending on its supply route.</p><p>If the complete hybrid system is Tata supplied/approved, 8-year battery replacement coverage is subject to the applicable written warranty terms. The on-grid certificate shown in our warranty guide does not cover battery warranty.</p></div></div></section><section id="hybrid-faq" class="hybrid-section hybrid-section-sand" aria-labelledby="hybrid-faq-title"><div class="container"><div class="section-title"><span class="section-eyebrow">11 · FREQUENTLY ASKED QUESTIONS</span><h2 id="hybrid-faq-title">Frequently asked questions</h2></div><div class="faq-grid"><details class="faq-item"><summary class="faq-question"><h3>Can Tata Power Solaroof hybrid systems use Deye or Solis inverters?</h3><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer hybrid-prose"><p>Yes. Deye and Solis equipment is available within applicable Tata Power Solaroof kit/co-branded configurations as well as in independently supplied custom hybrid systems. Availability, compatible batteries and exact models must be confirmed for the proposed installation.</p></div></details><details class="faq-item"><summary class="faq-question"><h3>What solar capacity is included in the featured Tata hybrid system?</h3><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer hybrid-prose"><p>The featured configuration uses nine Tata panels rated at 590–595 W each, giving approximately 5.31–5.36 kWp of DC solar capacity.</p>
-<p>The inverter's AC output rating is specified separately.</p></div></details><details class="faq-item"><summary class="faq-question"><h3>Is the featured Tata battery enough for a home?</h3><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer hybrid-prose"><p>The featured Tata configuration has approximately 5.2 kWh of battery storage, depending on the supplied Tata kit.</p><p>It depends on which appliances need backup and for how long. Essential lighting, fans and communication equipment may require much less power than pumps, air conditioners or heating appliances.</p><p>We recommend selecting backup circuits and calculating expected consumption before confirming the battery capacity.</p></div></details><details class="faq-item"><summary class="faq-question"><h3>Will hybrid solar work during a power cut?</h3><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer hybrid-prose"><p>A properly designed compatible hybrid system can power selected loads during grid outages, subject to sufficient available solar/battery energy, inverter capacity and the system's operating conditions.</p></div></details><details class="faq-item"><summary class="faq-question"><h3>Can a hybrid system operate without a battery?</h3><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer hybrid-prose"><p>Some hybrid-capable inverters support particular operating modes without a connected battery, but capabilities depend on the exact model. The battery-backed systems described on this page include storage because power-cut backup is a central customer requirement.</p></div></details><details class="faq-item"><summary class="faq-question"><h3>Can I run an air conditioner on hybrid solar?</h3><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer hybrid-prose"><p>Potentially, if the inverter, battery, wiring and backup circuits are designed for the AC's running and starting requirements. Operating an AC can significantly reduce battery backup duration.</p></div></details><details class="faq-item"><summary class="faq-question"><h3>What battery replacement coverage comes with the featured Tata system?</h3><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer hybrid-prose"><p>Battery replacement coverage: 8 years, subject to the applicable written warranty terms.</p><p>Battery cycle rating: 6,000, subject to model documentation. This cycle rating is separate from the replacement coverage.</p><p>Actual inverter and battery models, warranty conditions and included installation scope will be specified in the final quotation.</p></div></details><details class="faq-item"><summary class="faq-question"><h3>Can I get PM Surya Ghar subsidy on hybrid solar?</h3><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer hybrid-prose"><p>Eligibility depends on the installation's approved configuration and applicable programme requirements. An eligible residential rooftop solar installation may qualify for central subsidy, but battery storage itself does not create additional subsidy entitlement.</p>
+<p>The same model of inverter may have different support documentation depending on its supply route.</p><p>If the complete hybrid system is Tata supplied/approved, 8-year battery replacement coverage is subject to the applicable written warranty terms. The on-grid certificate shown in our warranty guide does not cover battery warranty.</p></div></div></section><section id="hybrid-faq" class="hybrid-section hybrid-section-sand" aria-labelledby="hybrid-faq-title"><div class="container"><div class="section-title"><span class="section-eyebrow">FREQUENTLY ASKED QUESTIONS</span><h2 id="hybrid-faq-title">Frequently asked questions</h2></div><div class="faq-grid"><details class="faq-item"><summary class="faq-question"><h3>Can Tata Power Solaroof hybrid systems use Deye or Solis inverters?</h3><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer hybrid-prose"><p>Yes. Deye and Solis equipment is available within applicable Tata Power Solaroof kit/co-branded configurations as well as in independently supplied custom hybrid systems. Availability, compatible batteries and exact models must be confirmed for the proposed installation.</p></div></details><details class="faq-item"><summary class="faq-question"><h3>What solar capacity is included in the featured Tata hybrid system?</h3><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer hybrid-prose"><p>The featured 5 kW package uses 9 × 590 Wp Tata DCR panels, a 5.31 kWp DC array, a 5 kW inverter and 5 kWh of nominal battery storage.</p>
+<p>The inverter's AC output rating is specified separately.</p></div></details><details class="faq-item"><summary class="faq-question"><h3>Is the featured Tata battery enough for a home?</h3><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer hybrid-prose"><p>The 5 kW Tata package lists 5 kWh nominal storage. Usable energy depends on the supplied battery and operating settings.</p><p>It depends on which appliances need backup and for how long. Essential lighting, fans and communication equipment may require much less power than pumps, air conditioners or heating appliances.</p><p>We recommend selecting backup circuits and calculating expected consumption before confirming the battery capacity.</p></div></details><details class="faq-item"><summary class="faq-question"><h3>Will hybrid solar work during a power cut?</h3><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer hybrid-prose"><p>A properly designed compatible hybrid system can power selected loads during grid outages, subject to sufficient available solar/battery energy, inverter capacity and the system's operating conditions.</p></div></details><details class="faq-item"><summary class="faq-question"><h3>Can a hybrid system operate without a battery?</h3><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer hybrid-prose"><p>Some hybrid-capable inverters support particular operating modes without a connected battery, but capabilities depend on the exact model. The battery-backed systems described on this page include storage because power-cut backup is a central customer requirement.</p></div></details><details class="faq-item"><summary class="faq-question"><h3>Can I run an air conditioner on hybrid solar?</h3><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer hybrid-prose"><p>Potentially, if the inverter, battery, wiring and backup circuits are designed for the AC's running and starting requirements. Operating an AC can significantly reduce battery backup duration.</p></div></details><details class="faq-item"><summary class="faq-question"><h3>What battery replacement coverage comes with the featured Tata system?</h3><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer hybrid-prose"><p>Battery replacement coverage: 8 years, subject to the applicable written warranty terms.</p><p>Battery cycle rating: 6,000, subject to model documentation. This cycle rating is separate from the replacement coverage.</p><p>Actual inverter and battery models, warranty conditions and included installation scope will be specified in the final quotation.</p></div></details><details class="faq-item"><summary class="faq-question"><h3>Can I get PM Surya Ghar subsidy on hybrid solar?</h3><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer hybrid-prose"><p>Eligibility depends on the installation's approved configuration and applicable programme requirements. An eligible residential rooftop solar installation may qualify for central subsidy, but battery storage itself does not create additional subsidy entitlement.</p>
 <p>We confirm eligibility before quotation.</p>
-<p>₹78,000 central CFA + ₹17,000 conditional state benefit. The additional ₹17,000 Rajasthan state benefit may apply to eligible beneficiaries under the solar-linked 150-units-per-month Nishulk Bijli scheme. Existing free-electricity enrollment alone does not confirm payment. Your connection’s state-scheme registration and DISCOM eligibility must be checked before this benefit is included in an estimate. State eligibility and disbursement are separate from central CFA redemption. ₹95,000 is the maximum combined assistance only where both central and state benefits apply.</p></div></details><details class="faq-item"><summary class="faq-question"><h3>Will my electricity bill become zero after installation?</h3><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer hybrid-prose"><p>A ₹0 monthly payable bill is possible with applicable Mukhya Mantri Muft Bijli Yojna benefits. A ₹0 annual payable bill is possible through export settlement with suitable system sizing. Actual results depend on solar generation, consumption and JVVNL import/export settlement; these outcomes are not guaranteed. We confirm subsidy eligibility before quoting.</p></div></details><details class="faq-item"><summary class="faq-question"><h3>Can an existing home inverter or battery be reused?</h3><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer hybrid-prose"><p>Possibly, but not automatically. Compatibility, electrical safety, battery technology and the proposed system design must be checked before integrating existing equipment.</p></div></details><details class="faq-item"><summary class="faq-question"><h3>Is a Tata Power Solaroof hybrid system the same as a custom hybrid system using Tata panels?</h3><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer hybrid-prose"><p>No. Official Tata Power Solaroof equipment supply, project processing and warranty documentation must be distinguished from independently configured systems, even where some equipment brands overlap.</p></div></details></div></div></section><section id="contact" class="hybrid-section hybrid-section-dark contact-section" aria-labelledby="contact-title">
+<p>₹78,000 central CFA + ₹17,000 conditional state benefit. The additional ₹17,000 Rajasthan state benefit may apply to eligible beneficiaries under the solar-linked 150-units-per-month Nishulk Bijli scheme. Existing free-electricity enrollment alone does not confirm payment. Your connection’s state-scheme registration and DISCOM eligibility must be checked before this benefit is included in an estimate. State eligibility and disbursement are separate from central CFA redemption. ₹95,000 is the maximum combined assistance only where both central and state benefits apply.</p></div></details><details class="faq-item"><summary class="faq-question"><h3>Will my electricity bill become zero after installation?</h3><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer hybrid-prose"><p>A ₹0 monthly payable bill is possible with applicable Mukhya Mantri Muft Bijli Yojna benefits. A ₹0 annual payable bill is possible through export settlement with suitable system sizing. Actual results depend on solar generation, consumption and JVVNL import/export settlement; these outcomes are not guaranteed. We confirm subsidy eligibility before quoting.</p></div></details><details class="faq-item"><summary class="faq-question"><h3>Can an existing home inverter or battery be reused?</h3><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer hybrid-prose"><p>Possibly, but not automatically. Compatibility, electrical safety, battery technology and the proposed system design must be checked before integrating existing equipment.</p></div></details><details class="faq-item"><summary class="faq-question"><h3>Is a Tata Power Solaroof hybrid system the same as a custom hybrid system using Tata panels?</h3><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer hybrid-prose"><p>No. Official Tata Power Solaroof equipment supply, project processing and warranty documentation must be distinguished from independently configured systems, even where some equipment brands overlap.</p></div></details></div></div></section><div class="container related-links-bar" style="padding-block:1.5rem;border-top:1px solid #dae3e6;"><p><strong>Related guides:</strong> <a href="/trydan-tech-battery">TRYDAN TECH 100Ah battery review</a> · <a href="/solar-installation-bhiwadi-tijara">Bhiwadi &amp; Tijara hybrid projects</a></p></div>
+<section id="contact" class="hybrid-section hybrid-section-dark contact-section" aria-labelledby="contact-title">
 <div class="container">
 <div class="section-title light">
-<span class="section-eyebrow">12 · GET A HYBRID SOLAR ASSESSMENT</span>
+<span class="section-eyebrow">GET A HYBRID SOLAR ASSESSMENT</span>
 <h2 id="contact-title">Find the right balance of solar generation and battery backup</h2>
 <p>A good hybrid system starts with understanding how electricity is used at your property—not with selecting the largest battery or the most expensive inverter.</p>
 </div>
@@ -462,7 +486,7 @@
 
 <div class="footer-top">
 <div class="footer-brand-col">
-<a href="/" class="footer-logo" aria-label="Behror Solar — Home">
+<a href="/" class="footer-logo">
 <p class="footer-brand">BEHROR SOLAR</p>
 <p>Engineered Rooftop Solar Solutions</p>
 </a>
@@ -497,16 +521,15 @@ X
 <div class="footer-partner-col">
 
 <div class="footer-logos-row">
-<img src="/images/global-green-energy-logo.png" alt="Global Green Energy, Alwar" class="footer-gge-logo" loading="lazy" decoding="async" width="244" height="60">
+<img src="/images/global-green-energy-logo.png" alt="Global Green Energy, Alwar" class="footer-gge-logo" loading="lazy" decoding="async" width="814" height="200">
 </div>
 
 <p class="footer-partner-statement">
-BehrorSolar.in is Global Green Energy's local solar platform for Behror, Neemrana and surrounding areas. Behror Solar was founded and is led by Mahendra Yadav, a partner and investor in Global Green Energy.
+Behror Solar was founded by Mahendra Yadav, a partner and investor in Global Green Energy. Behror Solar works with Global Green Energy on selected projects.
 </p>
 
 <p class="footer-partner-statement">
-Tata Rooftop Solar Channel Partner status can be independently verified
-using Tata Power's Dealer Locator.
+Global Green Energy is an authorised Tata Power Solaroof channel partner. You can verify this using Tata Power's Dealer Locator.
 </p>
 
 <a href="https://www.tatapower.com/renewables/solar-energy/dealer-locator"
@@ -547,11 +570,13 @@ Verify Tata Partner ↗
 <a href="/">Behror</a>
 <a href="/solar-installation-neemrana">Neemrana</a>
 <a href="/solar-installation-kotputli">Kotputli</a>
+<a href="/solar-installation-alwar">Alwar</a>
+<a href="/solar-installation-bhiwadi-tijara">Bhiwadi &amp; Tijara</a>
 </div>
 <div class="footer-group">
 <p class="footer-group-label">Company</p>
 <a href="/about">About</a>
-<a href="/#contact">Contact</a>
+<a href="#contact">Contact</a>
 <a href="/terms_and_conditions">Terms &amp; Conditions</a>
 <a href="/privacy_policy">Privacy Policy</a>
 </div>
@@ -559,10 +584,9 @@ Verify Tata Partner ↗
 
 </div>
 </footer>
-<aside class="contact-actions" aria-label="Quick contact">
-<a href="https://wa.me/919414453454?text=Hi%2C%20I%27m%20interested%20in%20solar%20for%20my%20property." class="contact-action contact-action-whatsapp" aria-label="WhatsApp Behror Solar" target="_blank" rel="noopener noreferrer">
-<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.599 5.393l-.999 3.648 3.889-1.02zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"></path></svg>
-</a>
+<aside class="contact-actions shell-actions" aria-label="Quick contact">
+  <a class="shell-call" href="tel:+919414453454">Call</a>
+  <a class="shell-whatsapp" href="https://wa.me/919414453454?text=Hi%2C%20I%27m%20interested%20in%20solar%20for%20my%20property." target="_blank" rel="noopener noreferrer">WhatsApp</a>
 </aside>
 <script type="application/ld+json">
 {
@@ -581,48 +605,84 @@ Verify Tata Partner ↗
       },
       "breadcrumb": {
         "@id": "https://behrorsolar.in/hybrid-solar-behror-neemrana#breadcrumb"
+      },
+      "inLanguage": "en-IN",
+      "publisher": {
+        "@id": "https://behrorsolar.in/#organization"
       }
     },
     {
       "@type": "Service",
       "@id": "https://behrorsolar.in/hybrid-solar-behror-neemrana#system",
       "name": "Hybrid Rooftop Solar Installation with Battery Backup",
-      "description": "Tata Power Solaroof, Voltra and custom Deye or Solis hybrid solar systems with battery backup in Behror, Neemrana, Tijara, Tapukara, Bhiwadi, Salarpur, Alwar and Kotputli. The featured configuration uses nine 590–595 W Tata DCR panels and an approximately 5.2 kWh battery bank, depending on the supplied Tata kit. The inverter rating is specified separately. The Sapna NGO CSR project at Dahikar Fort, Alwar has 20 kW of panels, a 20 kW inverter and 30 kWh of battery storage in a complete Tata system. Voltra Residential Hybrid has a 3 kW inverter and 2.5 kWh battery. The custom Deye or Solis BESS option uses non-Tata panels and equipment sized to requirements.",
+      "description": "Hybrid solar installation and backup assessment for selected appliances. Compare standard Tata Power Solaroof packages and custom Premier Energies quotations.",
       "provider": {
         "@id": "https://behrorsolar.in/#organization"
       },
       "areaServed": [
         {
           "@type": "Place",
-          "name": "Behror"
+          "name": "Behror",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Rajasthan"
+          }
         },
         {
           "@type": "Place",
-          "name": "Neemrana"
+          "name": "Neemrana",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Rajasthan"
+          }
         },
         {
           "@type": "Place",
-          "name": "Tijara"
+          "name": "Tijara",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Rajasthan"
+          }
         },
         {
           "@type": "Place",
-          "name": "Tapukara"
+          "name": "Tapukara",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Rajasthan"
+          }
         },
         {
           "@type": "Place",
-          "name": "Bhiwadi"
+          "name": "Bhiwadi",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Rajasthan"
+          }
         },
         {
           "@type": "Place",
-          "name": "Salarpur, Bhiwadi"
+          "name": "Salarpur, Bhiwadi",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Rajasthan"
+          }
         },
         {
           "@type": "Place",
-          "name": "Alwar"
+          "name": "Alwar",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Rajasthan"
+          }
         },
         {
           "@type": "Place",
-          "name": "Kotputli"
+          "name": "Kotputli",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Rajasthan"
+          }
         }
       ],
       "serviceType": "Rooftop Solar Installation",
@@ -644,6 +704,51 @@ Verify Tata Partner ↗
       "url": "https://behrorsolar.in/hybrid-solar-behror-neemrana",
       "mainEntityOfPage": {
         "@id": "https://behrorsolar.in/hybrid-solar-behror-neemrana"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Tata hybrid installations",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "@id": "https://behrorsolar.in/hybrid-solar-behror-neemrana#tata-hybrid-3kw-offer",
+            "name": "Tata Power Solaroof 3 kW hybrid installation",
+            "priceCurrency": "INR",
+            "price": "420000",
+            "url": "https://behrorsolar.in/hybrid-solar-behror-neemrana#hybrid-product-tata",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Tata Power Solaroof 3 kW hybrid installation",
+              "description": "6 panels and a 5 kW hybrid inverter. Standard installation before subsidy."
+            }
+          },
+          {
+            "@type": "Offer",
+            "@id": "https://behrorsolar.in/hybrid-solar-behror-neemrana#tata-hybrid-5kw-offer",
+            "name": "Tata Power Solaroof 5 kW hybrid installation",
+            "priceCurrency": "INR",
+            "price": "500000",
+            "url": "https://behrorsolar.in/hybrid-solar-behror-neemrana#hybrid-product-tata",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Tata Power Solaroof 5 kW hybrid installation",
+              "description": "9 panels and a 5 kW hybrid inverter. Standard installation before subsidy."
+            }
+          },
+          {
+            "@type": "Offer",
+            "@id": "https://behrorsolar.in/hybrid-solar-behror-neemrana#tata-hybrid-10kw-offer",
+            "name": "Tata Power Solaroof 10 kW hybrid installation",
+            "priceCurrency": "INR",
+            "price": "950000",
+            "url": "https://behrorsolar.in/hybrid-solar-behror-neemrana#hybrid-product-tata",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Tata Power Solaroof 10 kW hybrid installation",
+              "description": "16 panels and a 10 kW hybrid inverter. Standard installation before subsidy."
+            }
+          }
+        ]
       }
     },
     {
@@ -669,6 +774,46 @@ Verify Tata Partner ↗
       "mainEntity": [
         {
           "@type": "Question",
+          "name": "Should I go on-grid, hybrid or off-grid?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "\u003cp>If the grid is reliable and you mainly want a smaller bill, start with on-grid solar. The choice changes when you need power during an outage.\u003c/p>\n\u003ctable>\u003cthead>\u003ctr>\u003cth>System\u003c/th>\u003cth>When it makes sense\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>On-grid\u003c/td>\u003ctd>Your existing backup already lasts through most cuts.\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Hybrid with battery\u003c/td>\u003ctd>You want solar to recharge batteries and support selected loads during cuts.\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Off-grid\u003c/td>\u003ctd>You need to manage nights and cloudy days independently of JVVNL.\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Power cuts are frequent here. Should I pay extra for hybrid solar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "\u003cp>It depends on when your backup runs out. If the fans keep running until JVVNL restores supply, keeping the home inverter and adding on-grid solar may be enough.\u003c/p>\n\u003cp>If several cuts leave the batteries with too little time to recharge, a hybrid system that can recharge from the panels during an outage is worth considering. Tell us what stopped working during the last long cut and for how long.\u003c/p>"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a battery worth the extra money?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "\u003cp>Our 5 kW Tata hybrid package costs ₹5,00,000 against ₹2,85,000 for on-grid. That ₹2,15,000 difference covers the change in the whole package. If your current backup already lasts, we’d keep it. If outages interrupt work, compare the extra cost with the hours of backup you actually need.\u003c/p>"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my on-grid solar shut down during a daytime power cut?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "\u003cp>The inverter shuts down when the grid fails so your panels can’t feed electricity into a line that workers may be repairing. Even at noon, a standard on-grid system stops supplying the house.\u003c/p>\n\u003cp>Your home inverter can still power the appliances connected to it. If you want solar to keep running selected loads during the cut, ask for a system designed to operate safely with the grid disconnected.\u003c/p>"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can rooftop solar run my borewell or submersible pump?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "\u003cp>Yes, if the pump runs on the connection served by your solar system and the supply can handle it. During daylight the panels can cover part of the demand and the grid can supply the rest. A separate agricultural meter needs its own assessment.\u003c/p>\n\u003cp>For pumping during cuts, send a photo of the pump nameplate and tell us what else will run at the same time. The motor can draw much more power while starting than while running.\u003c/p>"
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Can Tata Power Solaroof hybrid systems use Deye or Solis inverters?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -680,7 +825,7 @@ Verify Tata Partner ↗
           "name": "What solar capacity is included in the featured Tata hybrid system?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The featured configuration uses nine Tata panels rated at 590–595 W each, giving approximately 5.31–5.36 kWp of DC solar capacity. The inverter's AC output rating is specified separately."
+            "text": "The featured 5 kW package uses 9 × 590 Wp Tata DCR panels, a 5.31 kWp DC array, a 5 kW inverter and 5 kWh of nominal battery storage. The inverter's AC output rating is specified separately."
           }
         },
         {
@@ -688,7 +833,7 @@ Verify Tata Partner ↗
           "name": "Is the featured Tata battery enough for a home?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The featured Tata configuration has approximately 5.2 kWh of battery storage, depending on the supplied Tata kit.It depends on which appliances need backup and for how long. Essential lighting, fans and communication equipment may require much less power than pumps, air conditioners or heating appliances.We recommend selecting backup circuits and calculating expected consumption before confirming the battery capacity."
+            "text": "The 5 kW Tata package lists 5 kWh nominal storage. Usable energy depends on the supplied battery and operating settings. It depends on which appliances need backup and for how long. Essential lighting, fans and communication equipment may require much less power than pumps, air conditioners or heating appliances. We recommend selecting backup circuits and calculating expected consumption before confirming the battery capacity."
           }
         },
         {
@@ -720,7 +865,7 @@ Verify Tata Partner ↗
           "name": "What battery replacement coverage comes with the featured Tata system?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Battery replacement coverage: 8 years, subject to the applicable written warranty terms.Battery cycle rating: 6,000, subject to model documentation. This cycle rating is separate from the replacement coverage.Actual inverter and battery models, warranty conditions and included installation scope will be specified in the final quotation."
+            "text": "Battery replacement coverage: 8 years, subject to the applicable written warranty terms. Battery cycle rating: 6,000, subject to model documentation. This cycle rating is separate from the replacement coverage. Actual inverter and battery models, warranty conditions and included installation scope will be specified in the final quotation."
           }
         },
         {
@@ -765,7 +910,10 @@ Verify Tata Partner ↗
       "@type": "WebSite",
       "@id": "https://behrorsolar.in/#website",
       "name": "Behror Solar",
-      "url": "https://behrorsolar.in/"
+      "url": "https://behrorsolar.in/",
+      "publisher": {
+        "@id": "https://behrorsolar.in/#organization"
+      }
     },
     {
       "@type": [
@@ -774,13 +922,17 @@ Verify Tata Partner ↗
       ],
       "@id": "https://behrorsolar.in/#organization",
       "name": "Behror Solar",
-      "url": "https://behrorsolar.in/"
+      "url": "https://behrorsolar.in/",
+      "founder": {
+        "@id": "https://behrorsolar.in/#mahendra-yadav"
+      }
     },
     {
       "@type": "Person",
       "@id": "https://behrorsolar.in/#mahendra-yadav",
       "name": "Mahendra Yadav",
-      "url": "https://behrorsolar.in/about"
+      "url": "https://behrorsolar.in/about#founder",
+      "jobTitle": "Founder, Behror Solar"
     }
   ]
 }
