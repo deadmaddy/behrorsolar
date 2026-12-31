@@ -1,0 +1,62 @@
+.practical .reader-copy h3 { font-size:1.28rem; margin:1.2rem 0 .45rem }
+.practical .reader-copy :is(ol,ul) { padding-left:1.4rem }
+.practical .reader-copy li { padding-left:.32rem }
+.practical .reader-copy li::marker { color:#005897; font-weight:700 }
+.practical .reader-copy details:not(.reader-mobile) { border-bottom:1px solid #c5d9e4 }
+.practical .reader-copy summary { cursor:pointer; padding:.85rem 0; font-weight:600; line-height:1.45 }
+.practical summary::marker { color:#005795 }
+.practical .reader-copy table { width:100%; border-collapse:collapse; margin:1.2rem 0; line-height:1.45 }
+.practical .reader-copy :is(th,td) { padding:.8rem clamp(.3rem,1.4vw,1rem); text-align:left; border-bottom:1px solid #c2d7e3 }
+.practical .reader-copy thead th { background:var(--shell-navy); color:white }
+.practical .reader-copy tbody tr:nth-child(even) { background:#eff6fb }
+.practical .reader-copy :is(th,td):not(:first-child) { text-align:right }
+.practical .reader-copy th small { display:block; color:#476277; font-size:.88rem; font-weight:400 }
+.practical .reader-photo { margin:1.35rem 0 }
+.practical .reader-photo img { max-height:26rem; object-fit:contain; background:#f0f5f8 }
+.practical figcaption { color:#395569; font-size:.95rem; margin-top:.55rem }
+.practical .risk { background:#fff4e8; border-color:#a64d12 }
+.seasons,.loan-fields,.loan-head { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem }
+.seasons { margin:1.2rem 0 }
+.seasons>div,.visit-list,.loan-tool { background:#eef6fc; padding:clamp(.9rem,2.1vw,1.4rem); border-radius:.85rem; border:1px solid #d0e2ee }
+.practical .seasons h3 { margin-top:0 }
+.visit-list,.loan-tool { min-width:0; margin:1.5rem 0 1rem }
+.visit-list legend { background:var(--shell-navy); padding:.35rem .85rem; color:white; border-radius:.48rem; font-weight:600 }
+.visit-list label { cursor:pointer; display:flex; gap:.8rem; padding:.75rem .2rem; line-height:1.5 }
+.visit-list label+label { border-top:1px solid #cee0eb }
+.visit-list input { flex:none; width:1.25rem; height:1.25rem; margin:.12rem 0 0; accent-color:#005998 }
+.loan-tool label { display:flex; flex-direction:column; justify-content:flex-end; min-width:0; gap:.35rem; font-size:.97rem; font-weight:600; line-height:1.38 }
+.loan-tool :is(input,select,button) { min-width:0; width:100%; background:#fff; color:var(--shell-navy); border:1px solid #809bb0; font:inherit; font-size:1rem; border-radius:.5rem; min-height:46px; padding:.6rem; box-sizing:border-box }
+.loan-tool :is(select,button) { cursor:pointer }
+.loan-tool select:focus-visible { outline:3px solid #bd5900; outline-offset:3px }
+.loan-tool :disabled { color:#526679; background:#e4ebf0 }
+.loan-fields { margin-block:1rem }
+.loan-actions { margin-block:1rem; display:flex; align-items:center; justify-content:space-between; gap:.45rem; flex-wrap:wrap; font-size:.95rem }
+.loan-actions button { width:auto; font-size:.95rem; color:#005795; font-weight:600 }
+.practical #loan-error { color:#932a19; font-weight:600 }
+#loan-error:empty { display:none }
+.loan-head { color:#fff; background:var(--shell-navy); border-radius:.7rem; padding:1rem; font-size:.96rem; line-height:1.45 }
+.loan-head strong { display:block; color:#b6f3db; font-size:clamp(1.35rem,2.7vw,1.85rem); margin-top:.35rem }
+.loan-tool dl { background:white; padding:.35rem 1rem; margin:0; border-radius:.65rem }
+.loan-tool dl>div { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:.25rem 1rem; padding:.65rem 0; line-height:1.4 }
+.loan-tool dl>div+div { border-top:1px solid #d1e0e7 }
+.loan-tool dd { font-weight:700; margin-left:auto }
+@media(max-width:39rem) {
+  .seasons { grid-template-columns:1fr }
+  .loan-fields { gap:.8rem }
+  .loan-tool label,.loan-head { font-size:.91rem }
+  .loan-head { gap:.55rem; padding:.85rem }
+  .loan-tool dl { font-size:.95rem }
+  .practical .reader-copy table { font-size:.9rem }
+}
+@media(max-width:24rem) {
+  .loan-tool { padding:.7rem }
+  .loan-tool select { font-size:.88rem; padding-inline:.25rem }
+  .loan-head { grid-template-columns:1fr }
+  .practical .reader-copy table { font-size:.83rem }
+}
+@media print {
+  .practical :is(.reader-index,.reader-mobile,.reader-meta a,.reader-invite,.loan-actions,#contact),.shell-actions { display:none }
+  .practical .reader-grid { display:block }
+  .practical :is(figure,.visit-list,table,.loan-head,dl) { break-inside:avoid }
+}
+@media (scripting:none) { .practical #loan-tool { display:none } }

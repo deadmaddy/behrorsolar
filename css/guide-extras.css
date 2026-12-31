@@ -1,0 +1,37 @@
+.directory:lang(hi) .reader-head h1,.directory:lang(hi) .resource h2 { line-height:1.35;letter-spacing:normal }
+.directory:lang(hi) .reader-label { letter-spacing:normal }
+.directory:lang(hi) .resource-text p { line-height:1.72 }
+.directory:lang(hi) #reset-guides { margin-top:.85rem }
+.meter-guide .reader-section { padding-block:clamp(1.45rem,3vw,2.3rem);border-bottom:1px solid #cbdce6 }
+.meter-guide .reader-section h2 { margin:0 0 1rem;font-size:clamp(1.5rem,3vw,2.1rem) }
+.meter-guide .reader-section h3 { font-size:1.18rem;margin:1.3rem 0 .45rem }
+.meter-guide .reader-section>p,.meter-guide .reader-section li,.meter-guide .faq-answer p,.meter-example p { max-width:77ch;margin:.8rem 0;color:#213e54;line-height:1.7 }
+.meter-guide :is(ul,ol) { padding-left:1.35rem }
+.meter-guide li::marker { color:#06548e;font-weight:bold }
+.meter-guide .faq-grid { display:block;margin:1.3rem 0 0 }
+.meter-guide .faq-item { background:#f0f7fc;padding:.85rem 1rem;margin:.6rem 0;border:1px solid #d1e1ec;border-radius:.65rem }
+.meter-guide .faq-question { display:list-item;cursor:pointer;padding:0 }
+.meter-guide .faq-question h3 { display:inline;margin:0;line-height:1.4;font-size:1.05rem }
+.meter-guide .faq-icon { display:none }
+.meter-guide .faq-answer { padding:0 }
+.meter-nav { display:flex;gap:.45rem 1.4rem;flex-wrap:wrap;padding:.75rem 1rem;background:#eaf4fa;border-radius:.65rem }
+.meter-nav a { font-size:.96rem;font-weight:600;padding:.4rem 0 }
+.meter-list,.meter-example { display:grid;gap:1rem;margin:1.35rem 0 }
+.meter-list>div { background:#eef6fb;border-radius:.8rem;padding:1.2rem }
+.meter-list dt { font-weight:700;font-size:1.13rem }
+.meter-list dd { margin:.4rem 0 0 }
+.meter-example { align-items:center;gap:clamp(1rem,4vw,3rem) }
+.meter-example>* { min-width:0 }
+.meter-example figure { margin:0;text-align:center }
+.meter-example img { display:block;width:100%;max-width:21rem;height:auto;border:1px solid #d1e1ec;margin:auto }
+.meter-example figcaption { font-size:.92rem;margin-top:.5rem }
+.meter-example table { width:100%;border-collapse:collapse;font-size:clamp(.8rem,2.9vw,1rem) }
+.meter-example caption { font-weight:600;text-align:left;margin-bottom:.5rem }
+.meter-example :is(th,td) { border-bottom:1px solid #c8dce7;padding:.65rem .23rem;text-align:right }
+.meter-example thead th { background:var(--shell-navy);color:white }
+.meter-example th:first-child { text-align:left;padding-left:.45rem }
+.meter-example td:last-child { font-weight:700;background:#e4f6ed }
+@media(min-width:48rem){
+  .meter-list { grid-template-columns:1fr 1fr }
+  .meter-example { grid-template-columns:minmax(14rem,1fr) minmax(0,2fr) }
+}
